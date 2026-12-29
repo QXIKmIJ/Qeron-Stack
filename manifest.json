@@ -237,8 +237,9 @@
     {
       "id": "browser",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "related official feature or upstream; exact archived copy unverified",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/commands/browser/"
     },
     {
       "id": "building-data-apps",
@@ -1000,8 +1001,9 @@
     {
       "id": "gcp-pipeline-resource-provisioning",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "related official feature or upstream; exact archived copy unverified",
+      "aliases": [],
+      "install_reference": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin"
     },
     {
       "id": "gcp-spark",
@@ -1112,8 +1114,9 @@
     {
       "id": "github",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "related official feature or upstream; exact archived copy unverified",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/remote-agents/"
     },
     {
       "id": "google-cloud-storage-basics",
@@ -1306,8 +1309,9 @@
     {
       "id": "migrate-agent-settings",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "related official feature or upstream; exact archived copy unverified",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/cli/reference/"
     },
     {
       "id": "migrate-workflows",
@@ -1411,8 +1415,9 @@
     {
       "id": "plugin",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "related official feature or upstream; exact archived copy unverified",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/plugins/"
     },
     {
       "id": "postgresql",
@@ -1579,8 +1584,9 @@
     {
       "id": "skill-creator",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "same native name as bundled dev-skills-skill-creator; archived variant not duplicated",
+      "aliases": [],
+      "related_bundle": "skills/dev-skills-skill-creator/SKILL.md"
     },
     {
       "id": "sonar-analyze",
@@ -1657,10 +1663,11 @@
     {
       "id": "swarm",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "related official feature or upstream; exact archived copy unverified",
       "aliases": [
         "native_swarm"
-      ]
+      ],
+      "install_reference": "https://antigravity.google/docs/cheatsheet/"
     },
     {
       "id": "swarm_monitor",
