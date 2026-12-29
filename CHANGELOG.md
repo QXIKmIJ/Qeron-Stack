@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Renamed the installer to Qeron Stack Setup (`qeron-stack-setup`); old links point to the new location.
+- Renamed the installer to Qeron Stack Setup (`qeron-stack-setup`). All repository links now point to the canonical files.
 
 - Renamed Qeron Stack and connected the knowledge-base workflow to full Setup.
 
