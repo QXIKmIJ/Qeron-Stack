@@ -61,3 +61,14 @@ General development skills from Agentic Awesome Skills retain each declared per-
 Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
 
 - [GoogleCloudPlatform/data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/tree/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306): [Apache-2.0](licenses/GoogleCloudPlatform--data-agent-kit-plugin-general.txt).
+
+## Закреплённые версии upstream для A-0.1.3
+
+Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
+
+- [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy/tree/3abcc662f80b8b16cb98aad7a8aaeec50b978ad4): [MIT](licenses/Leonxlnx--unlazy-general.txt).
+- [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070): [Apache-2.0](licenses/anthropics--skills-general.txt).
+- [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch/tree/ea74a73af425b7ab855864be9fdb6355de90d2bd): [MIT](licenses/jordan-gibbs--hyperresearch-general.txt).
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6): [MIT](licenses/nextlevelbuilder--ui-ux-pro-max-skill-general.txt).
+
+Hyperresearch is listed under its catalog name; the upstream entry point declares native name deep-research and requires its CLI. UI/UX Pro Max and MCP Builder are pinned upstream editions; they are not claims of byte-for-byte identity with the older archive. Unlazy hooks are not registered or enabled by the stack.

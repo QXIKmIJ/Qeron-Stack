@@ -1,11 +1,11 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.6",
+  "version": "A-0.1.7",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 158,
-  "unbundled_skill_candidates": 62,
+  "bundled_skills": 162,
+  "unbundled_skill_candidates": 58,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -1176,9 +1176,14 @@
     },
     {
       "id": "hyperresearch",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/jordan-gibbs/hyperresearch/blob/ea74a73af425b7ab855864be9fdb6355de90d2bd/skills/deep-research/SKILL.md",
+      "source_commit": "ea74a73af425b7ab855864be9fdb6355de90d2bd",
+      "copy": "pinned upstream",
+      "native_name": "deep-research",
+      "note": "Canonical Hyperresearch entry; requires its separate CLI. The distinct archived deep-research workflow is not vendored."
     },
     {
       "id": "inspect-in-devtools",
@@ -1282,9 +1287,12 @@
     },
     {
       "id": "mcp-builder",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md",
+      "source_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "copy": "pinned upstream"
     },
     {
       "id": "memory-leak-debugging",
@@ -1752,16 +1760,21 @@
     },
     {
       "id": "ui-ux-pro-max",
-      "included": false,
-      "status": "official upstream or installation reference only",
+      "included": true,
+      "status": "MIT",
       "aliases": [],
-      "install_reference": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "source_commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "copy": "pinned upstream"
     },
     {
       "id": "unlazy",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/Leonxlnx/unlazy/blob/3abcc662f80b8b16cb98aad7a8aaeec50b978ad4/SKILL.md",
+      "source_commit": "3abcc662f80b8b16cb98aad7a8aaeec50b978ad4",
+      "copy": "pinned upstream"
     },
     {
       "id": "using-git-worktrees",

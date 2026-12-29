@@ -138,7 +138,7 @@
 | [grill-me](../skills/grill-me/SKILL.md) | MIT | — | — |
 | [grill-with-docs](../skills/grill-with-docs/SKILL.md) | MIT | — | — |
 | [handoff](../skills/handoff/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/handoff/SKILL.md) | — |
-| hyperresearch | на проверке · файлы не включены | — | — |
+| [hyperresearch](../skills/hyperresearch/SKILL.md) | MIT | [исходник](https://github.com/jordan-gibbs/hyperresearch/blob/ea74a73af425b7ab855864be9fdb6355de90d2bd/skills/deep-research/SKILL.md) | — |
 | [inspect-in-devtools](../skills/inspect-in-devtools/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/inspect-in-devtools/SKILL.md) | — |
 | last30days | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/mvanhorn/last30days-skill) | — |
 | [lesson-notes](../skills/lesson-notes/SKILL.md) | Qeron | — | — |
@@ -150,7 +150,7 @@
 | map-ncbi-taxonomy | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | map_ncbi_taxonomy |
 | map-uberon | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | map_uberon |
 | mcp-app-development | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://antigravity.google/docs/mcp-apps/) | — |
-| mcp-builder | на проверке · файлы не включены | — | — |
+| [mcp-builder](../skills/mcp-builder/SKILL.md) | Apache-2.0 | [исходник](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md) | — |
 | [memory-leak-debugging](../skills/memory-leak-debugging/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/memory-leak-debugging/SKILL.md) | — |
 | migrate-agent-settings | на проверке · файлы не включены | — | — |
 | migrate-workflows | на проверке · файлы не включены | — | — |
@@ -210,8 +210,8 @@
 | [troubleshooting](../skills/troubleshooting/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/troubleshooting/SKILL.md) | — |
 | [typescript-pro](../skills/typescript-pro/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/typescript-pro/SKILL.md) | — |
 | ui-plugin-navigation | на проверке · файлы не включены | — | — |
-| ui-ux-pro-max | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | — |
-| unlazy | на проверке · файлы не включены | — | — |
+| [ui-ux-pro-max](../skills/ui-ux-pro-max/SKILL.md) | MIT | [исходник](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/ui-ux-pro-max/SKILL.md) | — |
+| [unlazy](../skills/unlazy/SKILL.md) | MIT | [исходник](https://github.com/Leonxlnx/unlazy/blob/3abcc662f80b8b16cb98aad7a8aaeec50b978ad4/SKILL.md) | — |
 | [using-git-worktrees](../skills/using-git-worktrees/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md) | — |
 | [using-superpowers](../skills/using-superpowers/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md) | — |
 | [uv](../skills/uv/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uv/SKILL.md) | — |
