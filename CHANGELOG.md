@@ -1,6 +1,8 @@
-# Qeron Skills Stack changelog
+# Qeron Stack changelog
 
 ## Unreleased
+
+- Renamed Qeron Stack and connected the knowledge-base workflow to full Setup.
 
 - English is the default for documentation and Setup; Russian editions are under `ru/`. The four translated bundled skills preserve their native identifiers.
 
