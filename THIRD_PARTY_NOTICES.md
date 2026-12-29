@@ -55,3 +55,9 @@ The two Telegram skills credit Vibeship Spawner Skills (Apache 2.0) in their sou
 - [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1): [MIT](licenses/sickn33--antigravity-awesome-skills-general.txt).
 
 General development skills from Agentic Awesome Skills retain each declared per-skill license. The pinned source appears in the manifest; both [MIT](licenses/sickn33--antigravity-awesome-skills-MIT.txt) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode) notices apply to their respective files.
+
+## Закреплённые версии upstream для A-0.1.3
+
+Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
+
+- [GoogleCloudPlatform/data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/tree/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306): [Apache-2.0](licenses/GoogleCloudPlatform--data-agent-kit-plugin-general.txt).

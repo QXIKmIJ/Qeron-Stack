@@ -1,11 +1,11 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.5",
+  "version": "A-0.1.6",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 155,
-  "unbundled_skill_candidates": 65,
+  "bundled_skills": 158,
+  "unbundled_skill_candidates": 62,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -340,8 +340,9 @@
     {
       "id": "context7-mcp",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/upstash/context7"
     },
     {
       "id": "conversations",
@@ -381,9 +382,12 @@
     },
     {
       "id": "dak-setup",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/dak-setup/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "dart-add-unit-test",
@@ -977,9 +981,12 @@
     },
     {
       "id": "gcp-managed-spark-upgrades",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-managed-spark-upgrades/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "gcp-pipeline-orchestration",
@@ -1016,9 +1023,12 @@
     },
     {
       "id": "gcp-spark-troubleshooting",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-spark-troubleshooting/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "gcs-security-assessment",
@@ -1182,8 +1192,9 @@
     {
       "id": "last30days",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/mvanhorn/last30days-skill"
     },
     {
       "id": "lesson-notes",
@@ -1335,8 +1346,9 @@
     {
       "id": "opencode",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://opencode.ai/docs/"
     },
     {
       "id": "openfda-database",
@@ -1415,9 +1427,9 @@
     {
       "id": "predictingthepast",
       "included": false,
-      "status": "official plugin reference only",
+      "status": "official upstream or installation reference only",
       "aliases": [],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "install_reference": "https://github.com/google-deepmind/science-skills/tree/main/skills/predictingthepast"
     },
     {
       "id": "prisma-expert",
@@ -1741,8 +1753,9 @@
     {
       "id": "ui-ux-pro-max",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
       "id": "unlazy",
@@ -1806,8 +1819,9 @@
     {
       "id": "web-design-guidelines",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
     },
     {
       "id": "workflow-skill-creator",
