@@ -2,13 +2,15 @@
 
 ## Unreleased
 
+- Renamed the installer to Qeron Stack Setup (`qeron-stack-setup`); old links point to the new location.
+
 - Renamed Qeron Stack and connected the knowledge-base workflow to full Setup.
 
 - English is the default for documentation and Setup; Russian editions are under `ru/`. The four translated bundled skills preserve their native identifiers.
 
 ## A-0.2.0
 
-- Reworked Qeron Skills Setup to inventory the environment, install native skills and MCP servers, configure the Qeron profile, explain manual steps, and verify the outcome.
+- Reworked Qeron Stack Setup to inventory the environment, install native skills and MCP servers, configure the Qeron profile, explain manual steps, and verify the outcome.
 - A full installation makes QGENT the default profile unless the user chooses to keep their previous primary profile or selects a different one. Existing instructions are preserved.
 - The README now links to a standalone Setup file, and the MCP catalog follows the same setup process.
 - The bundle is unchanged: 163 skills and 13 MCP servers. Automatic stack checks from QGENT and publication of the knowledge base are deferred.

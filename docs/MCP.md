@@ -20,7 +20,7 @@ A-0.2.0 · 13 components. Connection methods and requirements were checked again
 
 ## Connection checklist
 
-1. Start with [Qeron Skills Setup](../setup/qeron-skills-setup/SKILL.md). Identify the client and transport: local stdio and remote HTTP aren't interchangeable.
+1. Start with [Qeron Stack Setup](../setup/qeron-stack-setup/SKILL.md). Identify the client and transport: local stdio and remote HTTP aren't interchangeable.
 2. Ask the user only for missing information: which servers they need, which projects or profiles they're authorizing, and whether they have credentials or available quota.
 3. Connect the selected servers within the agreed scope. Start a new session, verify tool discovery, and run a harmless read-only test. If access is unavailable, state what you couldn't verify.
 4. Don't enable Browse, Playwright, and Chrome DevTools together by default. Choose the one that fits the task. Don't copy tokens, browser profile settings, or absolute paths from someone else's configuration.

@@ -4,13 +4,13 @@
 
 A portable collection of skills and MCP integrations for AI agents. Current stack version: **A-0.2.0**.
 
-## Start with Qeron Skills Setup
+## Start with Qeron Stack Setup
 
-**[Open the English setup skill](setup/qeron-skills-setup/SKILL.md)** · **[Download the English skill](https://raw.githubusercontent.com/QXIKmIJ/Qeron-Stack/main/setup/qeron-skills-setup/SKILL.md)** · **[Русский скилл установки](ru/setup/qeron-skills-setup/SKILL.md)**
+**[Open the English setup skill](setup/qeron-stack-setup/SKILL.md)** · **[Download the English skill](https://raw.githubusercontent.com/QXIKmIJ/Qeron-Stack/main/setup/qeron-stack-setup/SKILL.md)** · **[Русский скилл установки](ru/setup/qeron-stack-setup/SKILL.md)**
 
 Send your agent a link to this repository or directly to the Setup skill. A bare link starts setup in the current client: Setup installs the compatible stack if it is absent or updates the already installed components if present. If you ask for an explanation, a plan, or a security review instead, Setup makes no changes. You can also give an explicit request:
 
-> Install Qeron Stack in my current client using Qeron Skills Setup. Check the environment, install compatible components, configure MCP and the profile, then verify the result. Give me the exact step when you need me to act.
+> Install Qeron Stack in my current client using Qeron Stack Setup. Check the environment, install compatible components, configure MCP and the profile, then verify the result. Give me the exact step when you need me to act.
 
 Say “plan only” to preview without changes. On a full installation, QGENT becomes the primary profile by default and the previous instructions are preserved. If you choose a different profile or ask to keep the previous profile primary, Setup follows that choice.
 

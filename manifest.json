@@ -1892,7 +1892,9 @@
     }
   ],
   "setup": {
-    "path": "setup/qeron-skills-setup/SKILL.md",
+    "path": "setup/qeron-stack-setup/SKILL.md",
+    "localized_paths": { "ru": "ru/setup/qeron-stack-setup/SKILL.md" },
+    "legacy_names": ["qeron-skills-setup"],
     "version": "A-0.2.0"
   }
 }
