@@ -47,3 +47,11 @@
 
 Google DeepMind Science Skills: copyright 2026 Google LLC; code Apache-2.0, other materials CC BY 4.0; see [CC BY 4.0 terms](https://creativecommons.org/licenses/by/4.0/legalcode) and the [upstream data-source terms](licenses/google-deepmind--science-skills-SKILL_LICENSES.md). No model weights or datasets included.
 The two Telegram skills credit Vibeship Spawner Skills (Apache 2.0) in their source headers. The attributed Markdown versions come from Agentic Awesome Skills; applicable collection terms are preserved in licenses/.
+
+## Закреплённые версии upstream для A-0.1.3
+
+Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
+
+- [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1): [MIT](licenses/sickn33--antigravity-awesome-skills-general.txt).
+
+General development skills from Agentic Awesome Skills retain each declared per-skill license. The pinned source appears in the manifest; both [MIT](licenses/sickn33--antigravity-awesome-skills-MIT.txt) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode) notices apply to their respective files.

@@ -1,11 +1,11 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.4",
+  "version": "A-0.1.5",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 136,
-  "unbundled_skill_candidates": 84,
+  "bundled_skills": 155,
+  "unbundled_skill_candidates": 65,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -68,15 +68,21 @@
     },
     {
       "id": "api-design-principles",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-design-principles/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "api-documentation",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-documentation/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "api-provider-diagnostics",
@@ -92,21 +98,30 @@
     },
     {
       "id": "api-security-best-practices",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "CC-BY-4.0",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-security-best-practices/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "architecture-decision-records",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/architecture-decision-records/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "async-python-patterns",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/async-python-patterns/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "automation",
@@ -116,9 +131,12 @@
     },
     {
       "id": "bash-pro",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/bash-pro/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "bigquery-ai-ml",
@@ -270,8 +288,9 @@
     {
       "id": "clean-code",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "source reference only; licensing unverified",
+      "aliases": [],
+      "install_reference": "https://github.com/jackjin1997/ClawForge/tree/main/skills/clean-code"
     },
     {
       "id": "clinical-trials-database",
@@ -295,9 +314,12 @@
     },
     {
       "id": "code-review-excellence",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/code-review-excellence/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "compose-preview",
@@ -308,9 +330,12 @@
     },
     {
       "id": "concise-planning",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/concise-planning/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "context7-mcp",
@@ -506,9 +531,12 @@
     },
     {
       "id": "database-design",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/database-design/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "dataform-bigquery",
@@ -548,9 +576,12 @@
     },
     {
       "id": "debugging-strategies",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/debugging-strategies/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "deep-research",
@@ -590,9 +621,12 @@
     },
     {
       "id": "docker-expert",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/docker-expert/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "docx",
@@ -1058,9 +1092,12 @@
     },
     {
       "id": "git-advanced-workflows",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/git-advanced-workflows/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "github",
@@ -1279,9 +1316,12 @@
     },
     {
       "id": "nextjs-app-router-patterns",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/nextjs-app-router-patterns/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "notebook-guidance",
@@ -1356,15 +1396,21 @@
     },
     {
       "id": "postgresql",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/postgresql/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "postgresql-optimization",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/postgresql-optimization/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "predictingthepast",
@@ -1375,9 +1421,12 @@
     },
     {
       "id": "prisma-expert",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/prisma-expert/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "project-audit",
@@ -1410,15 +1459,21 @@
     },
     {
       "id": "python-patterns",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/python-patterns/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "react-best-practices",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/react-best-practices/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "receiving-code-review",
@@ -1670,9 +1725,12 @@
     },
     {
       "id": "typescript-pro",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/typescript-pro/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "ui-plugin-navigation",
