@@ -1,49 +1,49 @@
 ---
 name: providertest
-description: "Проверяет модели ИИ-провайдера: доступность, бесплатные лимиты, TTFT, скорость генерации и вызов инструментов. Формирует отчёт."
+description: "Test an AI provider's models for availability, free limits, TTFT, generation speed, and tool calling. Produce a report."
 ---
 
-# @providertest — проверка ИИ-провайдеров
+# @providertest: AI provider testing
 
-Версия: A-0.1.0
+Version: A-0.1.0
 
-Автор требований: QXIK_mIJ.
+Requirements author: QXIK_mIJ.
 
-## Назначение
-Проверь модели указанного провайдера и составь воспроизводимый отчёт. Эта инструкция не зависит от клиента: используй доступный API, агентскую оболочку и инструменты текущей среды. Не требуй OpenCode, Codex или Kelivo, если для задачи подходит другая среда. Не запускай тест только потому, что эту инструкцию добавили в контекст.
+## Purpose
+Test the requested provider's models and produce a reproducible report. This skill is client-independent: use the API, agent interface, and tools available in the current environment. Do not require OpenCode, Codex, or Kelivo if another environment fits. Do not start a test merely because this skill is in context.
 
-## Охват и расходы
-- «Проверь провайдера» — полный каталог моделей, доступных для моего аккаунта. Если провайдер действительно бесплатен для этого аккаунта, включая выданную бесплатную квоту или кредиты, проверяй все модели, которые покрывает эта квота. Если у провайдера платный доступ, проверяй только модели, доступные без реального списания.
-- «Все модели» и «только фри» явно задают охват. «Все модели» не разрешает расходы: покажи платные и неясные позиции в каталоге, но не запускай их без отдельного разрешения и согласованного бюджета. Если названы конкретные модели, не расширяй список тестов.
-- Учитывай правила для конкретной модели, аккаунта, региона и маршрута. Нулевая цена запроса и покрытие бесплатными кредитами — разные случаи; укажи, какой действует. Если возможность списания нельзя исключить, не запускай запрос. После исчерпания квоты не переходи на платный маршрут; отметь оставшиеся модели как непроверенные. Соблюдай ограничения провайдера, не обходи их и не повторяй запросы бесконечно.
-- Перечисляй все найденные ID в рамках запроса, даже если прогнать их не удалось. Различай каталог, доступ текущего аккаунта и успешный реальный вызов. Сначала сверяй доступные источники: официальный список, каталог API, условия цены и квот. Если каталог неполный, скажи об этом.
+## Scope and spending
+- “Test the provider” means the full catalog of models available to my account. If it is free for this account, including an applicable free quota or credits, test all models covered. For paid providers, test only models that will not incur a real charge.
+- “All models” and “free only” explicitly set the scope. “All models” does not authorize spending. Show paid and unclear entries in the catalog but do not call them without separate permission and an agreed budget. If particular models are named, do not broaden the test list.
+- Check restrictions for the exact model, account, region, and route. A free request and a request covered by free credits are different; state which applies. If a charge cannot be ruled out, do not send the request. When the quota is exhausted, do not switch to a paid route. Mark the remaining models untested. Follow provider restrictions; do not bypass them or retry indefinitely.
+- List every model ID found in scope even if it could not be tested. Distinguish the catalog, account access, and actual successful calls. Check the official list, API catalog, pricing, and quotas first. Flag an incomplete catalog.
 
-## Выбор режима
-Если режим указан, используй его. Если не указан и пользователь доступен, спроси: «Лёгкий или глубокий?». Если пользователь явно поручил работать автономно или сказал, что ушёл, без отдельного указания запускай лёгкий тест; глубокий сам не выбирай. Если нет API, учётных данных или подходящей оболочки, сделай доступную часть и назови пробел. Не выдавай чтение документации за прогон.
+## Choose a mode
+Use the mode specified. If none is specified and the user is available, ask “Light or deep?” If the user explicitly wants autonomous work or says they are away, use a light test unless told otherwise. Do not select deep mode on your own. If an API, credentials, or suitable interface is missing, do what is available and state the gap. Reading documentation does not count as running a test.
 
-## Лёгкий тест
-Для каждой подходящей модели:
-1. Отправь одинаковый потоковый текстовый запрос с ориентиром около 500 выходных токенов. Инструменты в этом запросе отключи. Дай достаточно места для ответа в пределах квоты; сравнивай фактический объём, а не число из промпта.
-2. Отдельно проверь tool calling на безопасной тестовой функции, например сложении двух чисел. Успех — получен структурированный вызов с правильными аргументами и модель вернула правильный итог после результата функции. Текст «я вызвал инструмент» не считается.
-3. Для нетекстовых моделей не подменяй тест несопоставимым: укажи тип модели и какие текстовые показатели неприменимы.
+## Light test
+For each eligible model:
+1. Send the same streaming text request targeting around 500 output tokens, with tools disabled. Allow enough space within quotas and compare actual output lengths, not the number in the prompt.
+2. Test tool calling separately with a harmless test function, such as adding two numbers. Success means a structured call with correct arguments followed by a correct model answer after the function result. “I called the tool” does not count.
+3. For non-text models, do not substitute a non-comparable test. State the model type and which text metrics do not apply.
 
-## Глубокий тест
-Дополнительно проверь каждую подходящую модель в указанной либо доступной агентской оболочке. Начни новый чат на одну модель; три шага ниже идут в этом же чате. Для всех моделей используй одинаковую тестовую среду, настройки и набор безопасных инструментов.
-1. Отправь «Привет» и замерь время от отправки до полного ответа. Это задержка всей оболочки, а не отдельный замер обработки системного промпта.
-2. Попроси кратко перечислить доступные тестовые инструменты и проверить явно заданный безопасный набор на синтетических данных. Для каждого запиши, что реально вызвалось и с каким результатом. Не запрашивай скрытые инструкции, приватные данные или секреты. Если интересует reasoning, разделяй заявленную настройку, наблюдаемое поле/сводку и отсутствие данных; не запрашивай скрытый ход рассуждений.
-3. В том же чате попроси написать связный текст на одинаковую для всех тему, ориентир около 1 000 выходных токенов, без поиска и инструментов. Замерь генерацию по фактическому выводу. Не смешивай результат из оболочки с прямым API.
-Если квота позволяет, повтори замеры и покажи медиану и число прогонов. При одном прогоне прямо это укажи.
+## Deep test
+Also test each eligible model in the specified or available agent interface. Start one new chat per model and complete all three steps in that chat. Use the same test environment, settings, and harmless tool set for every model.
+1. Send “Hello” and measure from submission until the whole answer arrives. This is end-to-end interface latency, not a separate measurement of system-prompt processing.
+2. Ask it to list available test tools briefly and test an explicit, harmless set with synthetic data. Record what was actually called and its result. Do not ask for hidden instructions, private data, or secrets. For reasoning, distinguish the declared setting, observable field or summary, and missing data; do not ask for hidden reasoning.
+3. In the same chat, ask for coherent text on an identical topic for every model, targeting around 1,000 output tokens, without search or tools. Measure actual generated output. Keep interface results separate from direct API results.
+If quota allows, repeat measurements and show the median and run count. Disclose single-run measurements.
 
-## Как считать и сравнивать
-- TTFT в этом отчёте — время от отправки запроса до первого непустого фрагмента видимого текста. Не считай пустой чанк, служебные поля, reasoning или начало tool call. Без наблюдаемого потока TTFT не измерен.
-- Скорость генерации — число видимых токенов после первого чанка, делённое на время от первого до последнего текстового чанка. Если доступны только общие токены с reasoning, не выдавай их за видимый текст. Оценку токенизатором пометь отдельно, если использовал её; иначе покажи «нет данных». Время до полного ответа записывай отдельно. Зафиксируй режим, настройки, клиент, дату и число прогонов.
-- Ищи качество модели отдельно от скорости провайдера. Сначала проверь Arena: Text, Agent и Coding раздельно, где модель присутствует. Приводи точную версию, название рейтинга, место или оценку, дату и ссылку. Если модели нет, используй другой признанный тест и назови, что он измеряет. Не переноси оценку похожего ID без подтверждения версии. Если задана моя шкала тиров, бери её как отдельное поле и не перезаписывай мою оценку внешним рейтингом.
+## Measurement and comparison
+- TTFT is time from request submission to the first non-empty chunk of visible text. Do not count empty chunks, metadata, reasoning, or the beginning of a tool call. Without an observable stream, TTFT was not measured.
+- Generation speed is visible tokens after the first chunk divided by elapsed time from the first to the final text chunk. Do not represent total tokens, including reasoning, as visible text. Label tokenizer estimates separately if used, or give “no data.” Report full response time separately. Record mode, settings, client, date, and run count.
+- Evaluate model quality separately from provider speed. Consult Arena first: Text, Agent, and Coding separately where the model is listed. Give the exact version, leaderboard name, rank or score, date, and link. If absent, use another recognized evaluation and describe what it measures. Do not transfer a score from a similar ID without confirming the version. If my tier scale is provided, list it separately without overriding it with an outside ranking.
 
-## Формат отчёта
-Начни с короткого вывода: какие варианты реально работают, какой лучше для агентской работы, какой быстрее и что мешает сравнению. Затем дай таблицу по всем моделям в согласованном охвате.
+## Report format
+Lead with a short conclusion: which options actually work, which is best for agent work, which is fastest, and what limits the comparison. Then give a table for all models in the agreed scope.
 
-Минимальные колонки: model ID | точная версия, если подтверждена | бесплатность и основание | статус теста | TTFT | видимые токены | токены/с | полное время | tool calling | reasoning (если проверялся) | Arena/другой тест и ссылка | ограничения.
+Minimum columns: model ID | verified exact version | free availability and basis | test status | TTFT | visible tokens | tokens/s | total time | tool calling | reasoning (if tested) | Arena/other evaluation and link | limitations.
 
-Не ставь нули вместо отсутствующих данных. Отличай «не проверено», «не поддерживается», «нет доступа», «квота исчерпана» и «ошибка». В глубоком режиме отдельно покажи результаты из оболочки и приложи список реальных вызовов. Приведи ссылки на каталог, цену, лимиты и рейтинги.
+Do not enter zero for missing data. Distinguish untested, unsupported, no access, quota exhausted, and error. In deep mode, separate interface results and include actual calls. Link to the catalog, pricing, limits, and rankings.
 
-Полный отчёт закончи тремя блоками, один раз и в этом порядке: Summary — итог; Self Review — что проверено и где пробелы; Next Steps — что делать дальше, либо «Дополнительных действий не требуется».
+End a full report with these three blocks, once and in order: Summary (outcome), Self Review (checks and gaps), Next Steps (what to do next, or “No further action required”).

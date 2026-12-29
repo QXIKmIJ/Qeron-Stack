@@ -1,26 +1,28 @@
 # Qeron Skills Stack
 
-Переносимый набор скиллов и MCP для ИИ-агентов. Текущая версия: **A-0.2.0**.
+[Русская документация](ru/README.md)
 
-## Начни с Qeron Skills Setup
+A portable collection of skills and MCP integrations for AI agents. Current stack version: **A-0.2.0**.
 
-**[Открыть скилл установки](setup/qeron-skills-setup/SKILL.md)** · **[Открыть файл для скачивания](https://raw.githubusercontent.com/QXIKmIJ/Qeron-Skills-Stack/main/setup/qeron-skills-setup/SKILL.md)**
+## Start with Qeron Skills Setup
 
-Отправь агенту ссылку на этот репозиторий или на Setup. Одной ссылки без пояснений достаточно: Setup проверит текущий клиент, установит стек, если его нет, или обновит уже установленные компоненты. Если ты попросишь только объяснить, составить план или проверить безопасность, ничего не установится и настройки не изменятся. Можно также указать задачу прямо:
+**[Open the English setup skill](setup/qeron-skills-setup/SKILL.md)** · **[Download the English skill](https://raw.githubusercontent.com/QXIKmIJ/Qeron-Skills-Stack/main/setup/qeron-skills-setup/SKILL.md)** · **[Русский скилл установки](ru/setup/qeron-skills-setup/SKILL.md)**
 
-> Установи Qeron Skills Stack в моём текущем клиенте по скиллу Qeron Skills Setup. Проверь окружение, установи совместимое, настрой MCP и профиль, затем проверь результат. Где нужно моё действие, дай конкретный шаг.
+Send your agent a link to this repository or directly to the Setup skill. A bare link starts setup in the current client: Setup installs the compatible stack if it is absent or updates the already installed components if present. If you ask for an explanation, a plan, or a security review instead, Setup makes no changes. You can also give an explicit request:
 
-Для просмотра без изменений начни сообщение с «Сначала только план». Если хочешь сохранить прежние инструкции основными, скажи это прямо. При полной установке без этого указания Setup ставит QGENT основным и сохраняет старую копию. Выбранный тобой профиль имеет приоритет.
+> Install Qeron Skills Stack in my current client using Qeron Skills Setup. Check the environment, install compatible components, configure MCP and the profile, then verify the result. Give me the exact step when you need me to act.
 
-## Что входит
+Say “plan only” to preview without changes. On a full installation, QGENT becomes the primary profile by default and the previous instructions are preserved. If you choose a different profile or ask to keep the previous profile primary, Setup follows that choice.
 
-- [Скиллы](docs/SKILLS.md): 163 папки в комплекте из 220 уникальных позиций исходной инвентаризации. Остальные перечислены без локальных копий: официальные ссылки, отложенные или исключённые позиции.
-- [MCP](docs/MCP.md): 13 серверов с источниками, транспортами и требованиями. Токены вводятся через безопасные настройки клиента, не в чат и не в Git.
-- [Промпты Qeron](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases): отдельные стабильные релизы QGENT, Qchat, Qmed и Qshort. Копии промптов в Skills Stack не храним.
-- [История версий](CHANGELOG.md).
+## What's included
 
-Setup не делает недоступные возможности доступными: при отсутствии прав или поддержки он выдаёт ручной шаг и проверяет результат после твоего действия. Публичный шаблон базы знаний ещё не выпущен. QGENT R-2.2.4 умеет вызывать Setup для обновления уже установленного стека.
+- [Skills](docs/SKILLS.md): 163 bundled folders from 220 unique entries in the source inventory. The catalog also identifies official install references and deferred or excluded entries. Third-party originals and their licenses are preserved.
+- [MCP](docs/MCP.md): 13 entries with sources, transports, and requirements. Enter tokens through the client's secure settings, never in chat or Git.
+- [Qeron agent profiles](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases): QGENT, Qchat, Qmed, and Qshort are versioned separately, not copied into Skills Stack.
+- [Changelog](CHANGELOG.md).
 
-## Авторство и лицензии
+Setup cannot grant access the client does not provide. If a capability is unavailable or needs manual approval, Setup gives a concrete step and verifies the result after you act. QGENT R-2.2.4 and later can invoke Setup to update an installed stack. A public knowledge-base template has not been released.
 
-Qeron Skills Stack собран QXIK_mIJ. [Лицензия репозитория Apache 2.0](LICENSE) не заменяет явно указанные лицензии отдельных файлов. Сторонние компоненты сохраняют лицензии и атрибуцию: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## Attribution and licenses
+
+Qeron Skills Stack was assembled by QXIK_mIJ. The repository's [Apache 2.0 license](LICENSE) does not override licenses stated in individual files. Third-party components retain their licenses and attribution; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

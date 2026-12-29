@@ -1,28 +1,28 @@
-# Каталог MCP
+# MCP catalog
 
-A-0.2.0 · 13 компонентов. Канал подключения и требования сверены по документации; запуск и работоспособность не тестировались. Перед установкой проверь документацию и совместимость именно своего клиента. Для локального сервера фиксируй проверенную версию пакета или релиза; не запускай скрипты вслепую.
+A-0.2.0 · 13 components. Connection methods and requirements were checked against the documentation; the servers were not run or tested. Before installing, check the documentation and compatibility for your specific client. For local servers, pin a package or release version you've reviewed. Don't run scripts you haven't checked.
 
-| Сервер | Для чего | Подключение и требования |
+| Server | Purpose | Connection and requirements |
 | --- | --- | --- |
-| [21st MCP / Magic](https://21st.dev/mcp) | Компоненты и примеры интерфейсов | Используй актуальный способ установки 21st для клиента. Может понадобиться вход или собственный ключ; не используй старый пакет только потому, что он есть в локальном отчёте. |
-| [Browse](https://github.com/anomalyco/browse) | Работа с настоящим браузером | Локальный `browse mcp` и спаренное расширение. Предпочитай отдельный профиль браузера и не подключай личные вкладки без необходимости. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | DOM, консоль и производительность | Локальный Node.js и совместимый Chrome. Для автономной диагностики используй изолированный профиль. |
-| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp/blob/main/server.json) | Индекс и связи в коде | Локальный stdio через поддерживаемый пакет npm или Python. Укажи разрешённую рабочую копию; индекс не добавляй в Git. |
-| [Context7](https://github.com/upstash/context7) | Документация библиотек | Удалённый Streamable HTTP или локальный npm/stdio. Проверь требования к OAuth или ключу у выбранного транспорта. |
-| [Data Agent Kit Notebook](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin) | Работа с аналитическими ноутбуками | Официальный Google Data Agent Kit. Установка отдельного сервера вне родного клиента не подтверждена; для облачных операций нужны свои проект и авторизация Google Cloud. Оставить выключенным, пока нет проверенного способа запуска в клиенте. |
-| [Dart MCP](https://dart.dev/tools/mcp-server) | Анализ, тесты и инструменты Dart/Flutter | Локальная команда `dart mcp-server` из поддерживаемого Dart SDK. Flutter SDK нужен для Flutter-операций. |
-| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Поиск и извлечение данных из веб-страниц | Локальный npm/stdio или удалённый HTTP по инструкции Firecrawl. Для полного доступа могут понадобиться ключ и квота. |
-| [Gemini API Docs MCP](https://ai.google.dev/gemini-api/docs/coding-agents#mcp-setup) | Поиск по документации Gemini | Удалённый `https://gemini-api-docs-mcp.dev`; это сервер документации, а не доступ к генерации Gemini. |
-| [Ghidra Headless MCP](https://github.com/mrphrazer/ghidra-headless-mcp) | Статический анализ собственных или разрешённых бинарников | Опциональный локальный сервер. Для реального анализа нужны совместимые Python, Ghidra и PyGhidra; имитация сервера не подтверждает работоспособность. |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Проверки пользовательских сценариев в браузере | Локальный [Node.js 20+](https://github.com/microsoft/playwright-mcp/releases) и поддерживаемый браузер; также есть вариант HTTP. Для тестов предпочитай изолированное окружение. |
-| [Serena](https://oraios.github.io/serena/02-usage/020_running.html) | Поиск символов и навигация в коде | Локальная среда проекта, stdio или Streamable HTTP. Проверь Python/uv и поддержку языка проекта. |
-| [Telegram Bot API MCP](https://github.com/TONresistor/telegram-mcp) | Действия от имени Telegram-бота | Локальный Node.js/stdio и токен бота от BotFather. Храни `TELEGRAM_BOT_TOKEN` как секрет клиента. Личный аккаунт не подключается. Не отправляй тестовые сообщения без согласованного адресата. |
+| [21st MCP / Magic](https://21st.dev/mcp) | UI components and examples | Follow 21st's current setup instructions for your client. You may need to sign in or provide your own key. Don't reuse an old package just because it appears in a local report. |
+| [Browse](https://github.com/anomalyco/browse) | Interacting with a real browser | Runs locally via `browse mcp` and a paired extension. Prefer a separate browser profile and don't connect personal tabs unless necessary. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | DOM, console, and performance tools | Requires local Node.js and a compatible version of Chrome. Use an isolated profile for unattended diagnostics. |
+| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp/blob/main/server.json) | Indexing code and mapping its relationships | Local stdio via a supported npm or Python package. Point it at an authorized working copy and keep the index out of Git. |
+| [Context7](https://github.com/upstash/context7) | Library documentation | Remote Streamable HTTP or local npm/stdio. Check whether your transport requires OAuth or an API key. |
+| [Data Agent Kit Notebook](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin) | Working with analytics notebooks | Part of Google's official Data Agent Kit. Standalone installation outside a supported client has not been verified. Cloud operations require your own Google Cloud project and credentials. Leave it disabled until you've verified how to run it in your client. |
+| [Dart MCP](https://dart.dev/tools/mcp-server) | Dart and Flutter analysis, tests, and tools | Run `dart mcp-server` locally using a supported Dart SDK. Flutter operations require the Flutter SDK. |
+| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Searching and extracting information from web pages | Local npm/stdio or remote HTTP, as documented by Firecrawl. Full access may require an API key and available quota. |
+| [Gemini API Docs MCP](https://ai.google.dev/gemini-api/docs/coding-agents#mcp-setup) | Searching Gemini documentation | Remote endpoint: `https://gemini-api-docs-mcp.dev`. This server provides documentation, not access to Gemini model generation. |
+| [Ghidra Headless MCP](https://github.com/mrphrazer/ghidra-headless-mcp) | Static analysis of binaries you own or are authorized to inspect | Optional local server. Analysis requires compatible versions of Python, Ghidra, and PyGhidra; running a mock server does not verify that analysis works. |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Testing browser user flows | Requires local [Node.js 20+](https://github.com/microsoft/playwright-mcp/releases) and a supported browser. HTTP is also available. Prefer an isolated environment for tests. |
+| [Serena](https://oraios.github.io/serena/02-usage/020_running.html) | Finding symbols and navigating code | Runs in the project's local environment over stdio or Streamable HTTP. Check Python/uv requirements and support for the project's language. |
+| [Telegram Bot API MCP](https://github.com/TONresistor/telegram-mcp) | Acting on behalf of a Telegram bot | Requires local Node.js/stdio and a bot token from BotFather. Store `TELEGRAM_BOT_TOKEN` in your client's secret store. It does not connect personal accounts. Don't send test messages without an agreed recipient. |
 
-## Чек-лист подключения
+## Connection checklist
 
-1. Начни с [Qeron Skills Setup](../setup/qeron-skills-setup/SKILL.md). Определи клиент и транспорт: локальный stdio и удалённый HTTP не взаимозаменяемы.
-2. Уточни у пользователя только недостающее: какие серверы нужны, какие проекты/профили разрешены, есть ли собственные учётные данные или квота.
-3. Подключи выбранное в согласованной области. Заново открой сессию, проверь обнаружение инструментов и сделай безвредный тест чтения. Если нет доступа, отметь, что именно не проверено.
-4. Не включай одновременно Browse, Playwright и Chrome DevTools по умолчанию: выбери инструмент по сценарию. Не переноси из чужого конфига токены, параметры браузерного профиля и абсолютные пути.
+1. Start with [Qeron Skills Setup](../setup/qeron-skills-setup/SKILL.md). Identify the client and transport: local stdio and remote HTTP aren't interchangeable.
+2. Ask the user only for missing information: which servers they need, which projects or profiles they're authorizing, and whether they have credentials or available quota.
+3. Connect the selected servers within the agreed scope. Start a new session, verify tool discovery, and run a harmless read-only test. If access is unavailable, state what you couldn't verify.
+4. Don't enable Browse, Playwright, and Chrome DevTools together by default. Choose the one that fits the task. Don't copy tokens, browser profile settings, or absolute paths from someone else's configuration.
 
-Shapez AI, MultiMarket, FunPay и Telegram Account исключены. Rune отдельно не выбран.
+Shapez AI, MultiMarket, FunPay, and Telegram Account are excluded. Rune was not selected as a separate component.

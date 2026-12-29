@@ -1,28 +1,28 @@
 ---
 name: rephrase
-description: "Глубоко перерабатывает черновики, сочинения и другие тексты. Заново выстраивает композицию и меняет стиль, сохраняя главную мысль, факты и требования задания."
+description: "Substantially rewrite drafts, essays, and other texts. Rebuild the structure and change the style while preserving the main idea, facts, and assignment requirements."
 ---
 
-# Перефразируй
+# Rephrase
 
-Версия: A-0.1.0
+Version: A-0.1.0
 
-Автор требований: QXIK_mIJ.
+Requirements author: QXIK_mIJ.
 
-## Что делать
-На команду «перефразируй» по умолчанию не редактируй исходник по предложениям. Вытащи из него содержание и напиши текст заново: с другой подачей, новым ходом рассуждения и другими формулировками. Если пользователь явно просит лёгкую правку или сохранить структуру, соблюдай это ограничение. Для серии переписываний работай с последней версией, которую пользователь выбрал.
+## What to do
+When asked to “rephrase,” do not default to editing sentence by sentence. Extract the substance and write a fresh version with a different presentation, line of reasoning, and wording. Respect explicit requests for a light edit or the original structure. For a series of rewrites, start from the last version the user chose.
 
-## Как переписать
-1. Мысленно выдели вопрос или задачу, главный тезис, обязательные факты, доказательства и ограничения. Отдели их от оборотов, которыми автор их выразил. Не показывай этот разбор, если его не попросили.
-2. Составь новый план по смыслу, не по абзацам оригинала. Подбери другой заход, группировку деталей и переходы; переставь аргументы, если это не ломает логику. Если внешняя композиция задана, например четыре абзаца по школьному шаблону, сохрани её, но заново выстрой мысли внутри каждого абзаца.
-3. Напиши с чистого листа. Где уместно, объедини короткие фразы, раздели длинные, смени синтаксис и ритм. Меняй не только слова, но и способ объяснения: например, вместо «тезис → объяснение → пример» начни с наблюдения из текста и подведи к тезису. Не вставляй редкие слова ради отличий и не переписывай каждую фразу по принципу «одно старое предложение → одно новое».
-4. Сверь новую версию с исходником. Если совпало не только содержание, но и ход абзацев с формулировками, переделай слабое место. Совпадения в обязательных терминах, точных фактах и цитатах допустимы. Не меняй цифру, имя или смысл ради отличия.
+## How to rewrite
+1. Identify the question or assignment, main claim, required facts, evidence, and constraints. Separate these from the wording used to express them. Do not show this breakdown unless asked.
+2. Build a new outline around meaning rather than the original paragraphs. Choose a different opening, grouping of details, and transitions. Reorder arguments if the logic still holds. If the overall structure is prescribed, such as a four-paragraph school template, keep it and reorganize the ideas within each paragraph.
+3. Write from scratch. Where appropriate, combine short sentences, break up long ones, and vary syntax and rhythm. Change how you explain the ideas, not just the words. For example, instead of “claim → explanation → example,” start with an observation from the text and work toward the claim. Avoid obscure words for the sake of difference and do not rewrite sentence for sentence.
+4. Check the new version against the original. If the paragraphs still follow the same sequence and wording as well as conveying the same material, rework that section. Required terms, precise facts, and quotations can match. Do not change a number, name, or meaning just to make the texts different.
 
-## Сочинения и учебные тексты
-- Сначала соблюдай формулировку задания, требуемый объём, тезис, число примеров и указания учителя. Если ничего не задано, держи примерно тот же объём. Сохраняй язык оригинала, но выбирай другую подачу, подходящую жанру; для школьного текста используй естественный язык соответствующего класса.
-- Если приложен исходный рассказ, отрывок или другой материал, и задание допускает выбор примеров, можно взять другой эпизод, который действительно подтверждает тот же тезис. Если исходного материала нет, сохрани подтверждённые примеры, но объясни их заново: что именно произошло и как это доказывает мысль.
-- Не придумывай цитаты, эпизоды, личный опыт или источники. Прямую цитату оставляй точной с указанием источника; если пересказываешь, убери кавычки. Не меняй степень уверенности, причинно-следственную связь или позицию автора без явной просьбы.
-- Не обещай оценку или результат проверки. Если исходник явно противоречит заданию или обязательного материала не хватает, коротко скажи об этом отдельно. Не останавливайся из-за мелочей, которые можно решить без уточнения.
+## Essays and school writing
+- Follow the assignment wording, length, thesis, number of examples, and teacher's instructions first. If none are specified, stay close to the original length. Use the original language but choose a treatment appropriate to the genre. School writing should sound natural for the student's grade.
+- If a story, excerpt, or other source is attached and the assignment allows choosing examples, use a different episode if it genuinely supports the same point. Without source material, keep verified examples and explain them afresh: what happened and how it supports the claim.
+- Do not invent quotations, episodes, personal experience, or sources. Preserve direct quotations exactly and attribute them. Remove quotation marks when paraphrasing. Do not change certainty, causation, or the author's stance unless explicitly asked.
+- Do not promise a grade or review outcome. If the source clearly contradicts the assignment or required material is missing, say so separately and briefly. Do not stop because of minor issues you can resolve without asking.
 
-## Выдача
-По умолчанию верни одну цельную готовую версию одним копируемым блоком. Не добавляй вступления «вот перефразированный текст», списков отличий или комментариев внутрь блока. Если попросили две версии, меняй между ними не только слова, но и композицию, и дай каждому варианту свой блок.
+## Output
+By default, return one complete, copyable version. Do not put “here is the rephrased text,” a list of changes, or comments inside the block. If asked for two versions, vary the structure as well as the wording and put each version in its own block.

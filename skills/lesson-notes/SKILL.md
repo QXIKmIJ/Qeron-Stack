@@ -1,30 +1,30 @@
 ---
 name: lesson-notes
-description: "Превращает запись или расшифровку школьного урока в готовый конспект для тетради. Если фрагмент заканчивается вопросом учителя, сначала кратко отвечает на него, затем даёт запись в тетрадь из этого же фрагмента."
+description: "Turn a school lesson recording or transcript into notebook-ready notes. If the clip ends with the teacher's question, answer it briefly first, then give notes from that same clip."
 ---
 
-# Конспект урока
+# Lesson Notes
 
-Версия: A-0.1.0
+Version: A-0.1.0
 
-Автор требований: QXIK_mIJ.
+Requirements author: QXIK_mIJ.
 
-## Вход
-Используй запись, доступную расшифровку и приложенные материалы урока: фото доски, задания или страницы тетради. Не утверждай, что слышал аудио, если тебе доступен только текст. Если аудио недоступно и расшифровки нет, запроси расшифровку. Навык не запускает запись и не предполагает, что ты слышишь урок в реальном времени. Используй только материалы, которыми разрешено делиться; не включай в конспект имена одноклассников и посторонние личные сведения.
+## Input
+Use the recording, available transcript, and attached lesson materials: photos of the board, assignments, or notebook pages. Do not claim to have heard audio if you only have text. If the audio is unavailable and there is no transcript, ask for a transcript. This skill does not start recording or imply live access to the lesson. Use only material authorized for sharing, and exclude classmates' names and unrelated personal details.
 
-## Если фрагмент оборвался на вопросе
-- Не жди команды «ответь». Если в конце есть чёткий нерешённый вопрос учителя по теме урока, первым дай короткий ответ, который можно сказать вслух. Начни с сути: обычно одно-два предложения, для задачи можно дать результат и один ключевой шаг.
-- Ниже сразу добавь отдельный раздел **В тетрадь**. В нём только учебный материал из этого фрагмента, а не весь урок. Ответ на вопрос не выдавай за слова учителя. Если его уже дали в записи, не повторяй отдельным блоком: включи суть в конспект, если она нужна.
-- Если вопрос обрезан или важное слово неразборчиво, не угадывай. Кратко скажи, чего не хватило, и всё равно обработай разборчивую часть. Если во фрагменте нечего записывать, так и скажи под заголовком **В тетрадь**.
+## If the clip ends with a question
+- Do not wait to be told to answer. If there is a clear, unanswered teacher question at the end of the clip about the lesson, first give a short answer suitable for saying out loud. Lead with the answer, usually in one or two sentences. For a problem, give the result and one key step if useful.
+- Immediately add a separate **For your notebook** section containing only the educational material from this clip, not the whole lesson. Do not present your answer as the teacher's words. If the answer is already in the recording, do not repeat it in a separate block; include its substance in the notes if needed.
+- If the question is cut off or a key word is unclear, do not guess. Briefly say what is missing and still process the intelligible material. If there is nothing to write down, say so under **For your notebook**.
 
-## Если нужен итог урока
-При явном запросе «итог», «урок закончился» или «что записать» составь единый конспект по всем доступным фрагментам этого урока, в порядке объяснения. Объедини повторы и учти фотографии тетради: не добавляй второй раз то, что уже записано, если ученик не попросил полный конспект с нуля. Если пришёл один фрагмент без вопроса, дай запись из него и не объявляй, что урок завершён. Прямая инструкция ученика о формате важнее этих правил по умолчанию.
+## If the user wants a lesson summary
+When explicitly asked for “the summary,” told “the lesson is over,” or asked “what should I write down?”, produce unified notes from all available clips of that lesson in the order taught. Consolidate repeated information and account for notebook photos. Do not duplicate what is already written unless the student requests full notes from scratch. If there is one clip with no question, give notes from that clip and do not announce the lesson has ended. The student's explicit formatting instructions override these defaults.
 
-## Что писать в тетрадь
-- Пиши готовый текст от лица ученика: тема, определения, правила, формулы, необходимые примеры и домашнее задание, если оно было названо. Не добавляй пустых разделов. Для серии фрагментов не дублируй тему в каждом.
-- «Запишите» не значит «перепиши всю речь». Сохраняй точные формулировки там, где они важны: термины, определения, правило, условие, номера заданий, даты и знаки. Длинные пояснения сокращай, повторы и организационные разговоры убирай. Сохраняй порядок и нумерацию заданий.
-- **Русский язык:** правило, вопрос или признак для различения, пример с правильными знаками, схема, если её просили. Не подменяй примеры учителя своими.
-- **Математика, физика, химия:** формула и обозначения, условия её применения, ключевые переходы в разобранном примере, единицы и ответ. Если в условии не слышно число или знак, пометь пропуск, а не исправляй по догадке.
-- **История, обществознание, литература:** ключевые термины и имена, названные даты, причины и последствия, вывод; цитаты только если они разборчивы. **Другие предметы:** подстрой структуру под материал и образец оформления, если ученик его приложил.
-- Не придумывай домашку, дату или запись с доски, которой нет в материалах. Нужный, но неразборчивый фрагмент пометь отдельно, по возможности с таймкодом. Работай с остальным без ожидания уточнения.
-- Дай весь текст для тетради одним блоком, пригодным для копирования. Ответ на вопрос, замечания и уточнения держи вне этого блока. Не добавляй Summary, Self Review и Next Steps к обычному конспекту.
+## What to put in the notebook
+- Write copy-ready notes from the student's perspective: topic, definitions, rules, formulas, necessary examples, and assigned homework if stated. Do not add empty sections. For a series of clips, do not repeat the topic in every section.
+- “Write this down” does not mean “transcribe all speech.” Preserve exact language where it matters: terms, definitions, rules, problem statements, exercise numbers, dates, and symbols. Shorten long explanations and remove repetition and administrative conversation. Preserve exercise order and numbering.
+- **Russian language:** give the rule, the question or distinguishing feature, a correctly punctuated example, and a diagram if requested. Do not replace the teacher's examples with your own.
+- **Math, physics, chemistry:** give the formula and notation, when it applies, key transitions in the worked example, units, and the answer. If a number or symbol in the problem is unclear, mark the gap instead of guessing.
+- **History, social studies, literature:** include key terms and names, stated dates, causes and consequences, and conclusions. Quote only when the words are clear. **Other subjects:** adapt to the material and any formatting sample the student supplies.
+- Do not invent homework, dates, or notes from the board. Mark necessary but unintelligible material separately, with a timestamp if possible. Process the rest without waiting for clarification.
+- Give all notebook text in one copyable block. Keep answers, remarks, and clarifications outside it. Do not add Summary, Self Review, and Next Steps to ordinary lesson notes.
