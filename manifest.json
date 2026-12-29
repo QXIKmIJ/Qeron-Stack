@@ -1,0 +1,1403 @@
+{
+  "name": "Qeron Skills Stack",
+  "version": "A-0.1.1",
+  "source_skill_folders": 256,
+  "exact_duplicate_folders_removed": 36,
+  "unique_source_skill_folders": 220,
+  "bundled_skills": 12,
+  "unbundled_skill_candidates": 208,
+  "skills": [
+    {
+      "id": "a11y-debugging",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "accidental-data-loss-prevention",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "agy-customizations",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "android-cli",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "android-cli-plugin",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "android-device-hub",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "device-hub"
+      ]
+    },
+    {
+      "id": "antigravity-guide",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "antigravity_guide"
+      ]
+    },
+    {
+      "id": "api-design-principles",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "api-documentation",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "api-provider-diagnostics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "api-security",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "api-security-best-practices",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "architecture-decision-records",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "async-python-patterns",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "automation",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bash-pro",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-ai-ml",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-bigframes",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-data-transfer-service",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-graph-author",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-graph-query",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-observability",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-optimization",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigquery-troubleshooting",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "bigtable-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "blender",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "brainstorming",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "browser",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "building-data-apps",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "chrome-devtools",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "chrome-extensions",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "citation-check-viewer",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "citation_check_viewer"
+      ]
+    },
+    {
+      "id": "citation-checker",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "citation_checker"
+      ]
+    },
+    {
+      "id": "clean-code",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "clinical-trials-database",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "clinical_trials_database"
+      ]
+    },
+    {
+      "id": "cloud-databases-onboarding",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "code-review-excellence",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "compose-preview",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "concise-planning",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "context7-mcp",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "conversations",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "cookie-debugging",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "credentials",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "curate-context",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "curated-dataset-viewer",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "curated_dataset_viewer"
+      ]
+    },
+    {
+      "id": "dak-setup",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-add-unit-test",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-build-cli-app",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-collect-coverage",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-fix-runtime-errors",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-generate-test-mocks",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-migrate-to-checks-package",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-resolve-package-conflicts",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-run-static-analysis",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-setup-ffi-assets",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-use-doc-examples",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-use-ffigen",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-use-path-package",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-use-pattern-matching",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-use-primary-constructors",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dart-write-documentation",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "data-autocleaning",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "database-design",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dataform-bigquery",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dataset-curator",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "dataset_curator"
+      ]
+    },
+    {
+      "id": "dbt-bigquery",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "debug-optimize-lcp",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "debugging-strategies",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "deep-research",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "deepdive",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dev-skills-skill-creator",
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": []
+    },
+    {
+      "id": "discover-assets",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "docker-expert",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "docx",
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": []
+    },
+    {
+      "id": "domain-modeling",
+      "included": true,
+      "status": "MIT",
+      "aliases": []
+    },
+    {
+      "id": "enforcing-resource-attribution",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "evidence-first-research",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "executing-plans",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "extension-to-functions-codebase",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "extension_to_functions_codebase"
+      ]
+    },
+    {
+      "id": "federate-lakehouse-catalog",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "find-skills",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "firebase-ai-logic-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_ai_logic_basics"
+      ]
+    },
+    {
+      "id": "firebase-app-hosting-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_app_hosting_basics"
+      ]
+    },
+    {
+      "id": "firebase-auth-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_auth_basics"
+      ]
+    },
+    {
+      "id": "firebase-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_basics"
+      ]
+    },
+    {
+      "id": "firebase-crashlytics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_crashlytics"
+      ]
+    },
+    {
+      "id": "firebase-data-connect",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_data_connect_basics"
+      ]
+    },
+    {
+      "id": "firebase-firestore",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_firestore"
+      ]
+    },
+    {
+      "id": "firebase-hosting-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_hosting_basics"
+      ]
+    },
+    {
+      "id": "firebase-remote-config-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_remote_config_basics"
+      ]
+    },
+    {
+      "id": "firebase-security-rules-auditor",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firebase_security_rules_auditor"
+      ]
+    },
+    {
+      "id": "firestore-rules-creation",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "firestore_rules_creation"
+      ]
+    },
+    {
+      "id": "flutter-add-integration-test",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-add-widget-preview",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-add-widget-test",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-apply-architecture-best-practices",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-build-responsive-layout",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-fix-layout-issues",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-implement-json-serialization",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-setup-declarative-routing",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-setup-localization",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "flutter-use-http-package",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "frontend-design",
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [
+        "dev-skills-frontend-design"
+      ]
+    },
+    {
+      "id": "gcp-composer-troubleshooting",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-data-pipelines",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-dataflow",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-managed-airflow-dag-authoring",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-managed-airflow-migrations",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-managed-airflow-recommendations",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-managed-spark-upgrades",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-pipeline-orchestration",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-pipeline-resource-provisioning",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-spark",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-spark-observability",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcp-spark-troubleshooting",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gcs-security-assessment",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gemini-api-cli",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gemini-api-dev",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gemini-embeddings-rag",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gemini-live-api-dev",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "gemini-omni-flash-api",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "generative_ui",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "genie-4-live-world",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "git-advanced-workflows",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "github",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "google-cloud-storage-basics",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "google-cloud-storage-bucket-architect",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "google-cloud-storage-fuse",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "google-maps-platform",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "google_maps_platform"
+      ]
+    },
+    {
+      "id": "grill-me",
+      "included": true,
+      "status": "MIT",
+      "aliases": []
+    },
+    {
+      "id": "grill-with-docs",
+      "included": true,
+      "status": "MIT",
+      "aliases": []
+    },
+    {
+      "id": "handoff",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "hyperresearch",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "inspect-in-devtools",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "last30days",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "lesson-notes",
+      "included": true,
+      "status": "Qeron",
+      "aliases": []
+    },
+    {
+      "id": "literature-search-arxiv",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "literature_search_arxiv"
+      ]
+    },
+    {
+      "id": "literature-search-biorxiv",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "literature_search_biorxiv"
+      ]
+    },
+    {
+      "id": "literature-search-europepmc",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "literature_search_europepmc"
+      ]
+    },
+    {
+      "id": "literature-search-openalex",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "literature_search_openalex"
+      ]
+    },
+    {
+      "id": "managing-python-dependencies",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "map-ncbi-taxonomy",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "map_ncbi_taxonomy"
+      ]
+    },
+    {
+      "id": "map-uberon",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "map_uberon"
+      ]
+    },
+    {
+      "id": "mcp-app-development",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "mcp-builder",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "memory-leak-debugging",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "migrate-agent-settings",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "migrate-workflows",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "ml-best-practices",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "modern-web-guidance",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "nextjs-app-router-patterns",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "notebook-guidance",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "opencode",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "openfda-database",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "openfda_database"
+      ]
+    },
+    {
+      "id": "paper-finder",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "paper_finder"
+      ]
+    },
+    {
+      "id": "paper-processing",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "paper_processing"
+      ]
+    },
+    {
+      "id": "pdf",
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": []
+    },
+    {
+      "id": "permissioned-github",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "planning-with-files",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "plugin",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "postgresql",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "postgresql-optimization",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "predictingthepast",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "prisma-expert",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "project-audit",
+      "included": true,
+      "status": "Qeron",
+      "aliases": []
+    },
+    {
+      "id": "project-investigation-and-handoff",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "providertest",
+      "included": true,
+      "status": "Qeron",
+      "aliases": []
+    },
+    {
+      "id": "pubmed-database",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "pubmed_database"
+      ]
+    },
+    {
+      "id": "python-patterns",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "react-best-practices",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "receiving-code-review",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "rephrase",
+      "included": true,
+      "status": "Qeron",
+      "aliases": []
+    },
+    {
+      "id": "report",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "requesting-code-review",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "research",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "resolving-mcp-region-configs",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "run-workflow",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "schema-mapping",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "science-overview",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "science_overview"
+      ]
+    },
+    {
+      "id": "setup-matt-pocock-skills",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "skill-creator",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-analyze",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-coverage",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-dependency-risks",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-duplication",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-fix-issue",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-integrate",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-list-issues",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-list-projects",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "sonar-quality-gate",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "subagent-driven-development",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "swarm",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "native_swarm"
+      ]
+    },
+    {
+      "id": "swarm_monitor",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "swarm_narrator",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "swarm_pane",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "systematic-debugging",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "telegram-bot-builder",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "telegram-mini-app",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "test-driven-development",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "to-spec",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "to-tickets",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "troubleshooting",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "typescript-pro",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "ui-plugin-navigation",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "unlazy",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "using-git-worktrees",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "using-superpowers",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "uv",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "verification-before-completion",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "superpowers-verification-before-completion"
+      ]
+    },
+    {
+      "id": "visualize",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "wayfinder",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "web-design-guidelines",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "workflow-skill-creator",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "workflow_skill_creator"
+      ]
+    },
+    {
+      "id": "writing-plans",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "writing-skills",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": []
+    },
+    {
+      "id": "xcode-project-setup",
+      "included": false,
+      "status": "pending provenance/license",
+      "aliases": [
+        "xcode_project_setup"
+      ]
+    },
+    {
+      "id": "xlsx",
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": []
+    }
+  ]
+}
