@@ -1,17 +1,20 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.2",
+  "version": "A-0.1.3",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 102,
-  "unbundled_skill_candidates": 118,
+  "bundled_skills": 122,
+  "unbundled_skill_candidates": 98,
   "skills": [
     {
       "id": "a11y-debugging",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/a11y-debugging/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "accidental-data-loss-prevention",
@@ -25,8 +28,9 @@
     {
       "id": "agy-customizations",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "built-in feature reference only",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/commands/agy-customizations/"
     },
     {
       "id": "android-cli",
@@ -175,9 +179,12 @@
     },
     {
       "id": "bigquery-troubleshooting",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-troubleshooting/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "bigtable-basics",
@@ -220,31 +227,39 @@
     },
     {
       "id": "chrome-devtools",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/chrome-devtools/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "chrome-extensions",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/chrome-extensions/SKILL.md",
+      "source_commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "copy": "pinned upstream"
     },
     {
       "id": "citation-check-viewer",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "citation_check_viewer"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "citation-checker",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "citation_checker"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "clean-code",
@@ -255,10 +270,11 @@
     {
       "id": "clinical-trials-database",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "clinical_trials_database"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "cloud-databases-onboarding",
@@ -323,10 +339,11 @@
     {
       "id": "curated-dataset-viewer",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "curated_dataset_viewer"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "dak-setup",
@@ -496,10 +513,11 @@
     {
       "id": "dataset-curator",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "dataset_curator"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "dbt-bigquery",
@@ -512,9 +530,12 @@
     },
     {
       "id": "debug-optimize-lcp",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/debug-optimize-lcp/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "debugging-strategies",
@@ -631,25 +652,34 @@
     },
     {
       "id": "finishing-a-development-branch",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch/SKILL.md",
+      "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "copy": "pinned upstream"
     },
     {
       "id": "firebase-ai-logic-basics",
-      "included": false,
-      "status": "pending provenance/license",
+      "included": true,
+      "status": "Apache-2.0",
       "aliases": [
         "firebase_ai_logic_basics"
-      ]
+      ],
+      "source": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-ai-logic-basics/SKILL.md",
+      "source_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "copy": "pinned upstream"
     },
     {
       "id": "firebase-app-hosting-basics",
-      "included": false,
-      "status": "pending provenance/license",
+      "included": true,
+      "status": "Apache-2.0",
       "aliases": [
         "firebase_app_hosting_basics"
-      ]
+      ],
+      "source": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-app-hosting-basics/SKILL.md",
+      "source_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "copy": "pinned upstream"
     },
     {
       "id": "firebase-auth-basics",
@@ -675,11 +705,14 @@
     },
     {
       "id": "firebase-crashlytics",
-      "included": false,
-      "status": "pending provenance/license",
+      "included": true,
+      "status": "Apache-2.0",
       "aliases": [
         "firebase_crashlytics"
-      ]
+      ],
+      "source": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-crashlytics/SKILL.md",
+      "source_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "copy": "pinned upstream"
     },
     {
       "id": "firebase-data-connect",
@@ -907,9 +940,12 @@
     },
     {
       "id": "gcp-pipeline-orchestration",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-pipeline-orchestration/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "gcp-pipeline-resource-provisioning",
@@ -961,9 +997,12 @@
     },
     {
       "id": "gemini-api-dev",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-api-dev/SKILL.md",
+      "source_commit": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "copy": "pinned upstream"
     },
     {
       "id": "gemini-embeddings-rag",
@@ -1083,9 +1122,12 @@
     },
     {
       "id": "inspect-in-devtools",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/inspect-in-devtools/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "last30days",
@@ -1102,34 +1144,38 @@
     {
       "id": "literature-search-arxiv",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "literature_search_arxiv"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "literature-search-biorxiv",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "literature_search_biorxiv"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "literature-search-europepmc",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "literature_search_europepmc"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "literature-search-openalex",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "literature_search_openalex"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "managing-python-dependencies",
@@ -1143,18 +1189,20 @@
     {
       "id": "map-ncbi-taxonomy",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "map_ncbi_taxonomy"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "map-uberon",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "map_uberon"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "mcp-app-development",
@@ -1170,9 +1218,12 @@
     },
     {
       "id": "memory-leak-debugging",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/memory-leak-debugging/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "migrate-agent-settings",
@@ -1197,9 +1248,12 @@
     },
     {
       "id": "modern-web-guidance",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md",
+      "source_commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "copy": "pinned upstream"
     },
     {
       "id": "nextjs-app-router-patterns",
@@ -1209,9 +1263,12 @@
     },
     {
       "id": "notebook-guidance",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/notebook-guidance/SKILL.md",
+      "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+      "copy": "pinned upstream"
     },
     {
       "id": "opencode",
@@ -1222,26 +1279,29 @@
     {
       "id": "openfda-database",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "openfda_database"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "paper-finder",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "paper_finder"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "paper-processing",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "paper_processing"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "pdf",
@@ -1282,8 +1342,9 @@
     {
       "id": "predictingthepast",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official plugin reference only",
+      "aliases": [],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "prisma-expert",
@@ -1312,10 +1373,11 @@
     {
       "id": "pubmed-database",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "pubmed_database"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "python-patterns",
@@ -1352,9 +1414,12 @@
     },
     {
       "id": "requesting-code-review",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md",
+      "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "copy": "pinned upstream"
     },
     {
       "id": "research",
@@ -1392,10 +1457,11 @@
     {
       "id": "science-overview",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "science_overview"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "setup-matt-pocock-skills",
@@ -1415,62 +1481,74 @@
     {
       "id": "sonar-analyze",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-coverage",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-dependency-risks",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-duplication",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-fix-issue",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-integrate",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-list-issues",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-list-projects",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "sonar-quality-gate",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "upstream source-available reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66"
     },
     {
       "id": "subagent-driven-development",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md",
+      "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "copy": "pinned upstream"
     },
     {
       "id": "swarm",
@@ -1548,9 +1626,12 @@
     },
     {
       "id": "troubleshooting",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "BSD-3-Clause",
+      "aliases": [],
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/troubleshooting/SKILL.md",
+      "source_commit": "d736194c3b4bbff60b81f5017f4cc0788648628b",
+      "copy": "pinned upstream"
     },
     {
       "id": "typescript-pro",
@@ -1578,9 +1659,12 @@
     },
     {
       "id": "using-git-worktrees",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md",
+      "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "copy": "pinned upstream"
     },
     {
       "id": "using-superpowers",
@@ -1594,8 +1678,9 @@
     {
       "id": "uv",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official plugin reference only",
+      "aliases": [],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "verification-before-completion",
@@ -1632,10 +1717,11 @@
     {
       "id": "workflow-skill-creator",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "workflow_skill_creator"
-      ]
+      ],
+      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "writing-plans",
@@ -1648,9 +1734,12 @@
     },
     {
       "id": "writing-skills",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/SKILL.md",
+      "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "copy": "pinned upstream"
     },
     {
       "id": "xcode-project-setup",

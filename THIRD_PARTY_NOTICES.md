@@ -23,3 +23,14 @@
 - [mattpocock/skills](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581): [MIT](licenses/mattpocock--skills.txt).
 - [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195): [MIT](licenses/obra--superpowers.txt).
 - [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/d39719a60cc463f507bec94c362b15b2bdd08a4e): [MIT](licenses/vercel-labs--skills.txt).
+
+## Закреплённые версии upstream для A-0.1.3
+
+Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
+
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/d736194c3b4bbff60b81f5017f4cc0788648628b): [BSD-3-Clause](licenses/ChromeDevTools--chrome-devtools-mcp.txt).
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance/tree/f86bda736bdb4cf7391e097b74adb0c2c8b700d0): [Apache-2.0](licenses/GoogleChrome--modern-web-guidance.txt).
+- [GoogleCloudPlatform/data-agent-kit-plugin](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/tree/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306): [Apache-2.0](licenses/GoogleCloudPlatform--data-agent-kit-plugin.txt).
+- [firebase/agent-skills](https://github.com/firebase/agent-skills/tree/0cda37b501bfe644b95e821bbf872de4f6efe820): [Apache-2.0](licenses/firebase--agent-skills.txt).
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2): [Apache-2.0](licenses/google-gemini--gemini-skills.txt).
+- [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195): [MIT](licenses/obra--superpowers.txt).
