@@ -1,228 +1,228 @@
 # Каталог скиллов
 
-36 одинаковых папок исключены после сравнения всех путей и SHA-256 каждого файла. Совпадение назначения не считается доказательством дублирования.
+36 одинаковых папок исключены после сравнения всех путей и SHA-256 каждого файла. Для 90 добавленных скиллов использованы файлы из проверенных публичных исходников на указанных коммитах, а не неизвестные локальные варианты.
 
-| Скилл | Статус | Имена точных копий |
-| --- | --- | --- |
-| a11y-debugging | на проверке · файлы не включены | — |
-| accidental-data-loss-prevention | на проверке · файлы не включены | — |
-| agy-customizations | на проверке · файлы не включены | — |
-| android-cli | на проверке · файлы не включены | — |
-| android-cli-plugin | на проверке · файлы не включены | — |
-| android-device-hub | на проверке · файлы не включены | device-hub |
-| antigravity-guide | на проверке · файлы не включены | antigravity_guide |
-| api-design-principles | на проверке · файлы не включены | — |
-| api-documentation | на проверке · файлы не включены | — |
-| api-provider-diagnostics | на проверке · файлы не включены | — |
-| api-security | на проверке · файлы не включены | — |
-| api-security-best-practices | на проверке · файлы не включены | — |
-| architecture-decision-records | на проверке · файлы не включены | — |
-| async-python-patterns | на проверке · файлы не включены | — |
-| automation | на проверке · файлы не включены | — |
-| bash-pro | на проверке · файлы не включены | — |
-| bigquery-ai-ml | на проверке · файлы не включены | — |
-| bigquery-bigframes | на проверке · файлы не включены | — |
-| bigquery-data-transfer-service | на проверке · файлы не включены | — |
-| bigquery-graph-author | на проверке · файлы не включены | — |
-| bigquery-graph-query | на проверке · файлы не включены | — |
-| bigquery-observability | на проверке · файлы не включены | — |
-| bigquery-optimization | на проверке · файлы не включены | — |
-| bigquery-troubleshooting | на проверке · файлы не включены | — |
-| bigtable-basics | на проверке · файлы не включены | — |
-| blender | на проверке · файлы не включены | — |
-| brainstorming | на проверке · файлы не включены | — |
-| browser | на проверке · файлы не включены | — |
-| building-data-apps | на проверке · файлы не включены | — |
-| chrome-devtools | на проверке · файлы не включены | — |
-| chrome-extensions | на проверке · файлы не включены | — |
-| citation-check-viewer | на проверке · файлы не включены | citation_check_viewer |
-| citation-checker | на проверке · файлы не включены | citation_checker |
-| clean-code | на проверке · файлы не включены | — |
-| clinical-trials-database | на проверке · файлы не включены | clinical_trials_database |
-| cloud-databases-onboarding | на проверке · файлы не включены | — |
-| code-review-excellence | на проверке · файлы не включены | — |
-| compose-preview | на проверке · файлы не включены | — |
-| concise-planning | на проверке · файлы не включены | — |
-| context7-mcp | на проверке · файлы не включены | — |
-| conversations | на проверке · файлы не включены | — |
-| cookie-debugging | на проверке · файлы не включены | — |
-| credentials | на проверке · файлы не включены | — |
-| curate-context | на проверке · файлы не включены | — |
-| curated-dataset-viewer | на проверке · файлы не включены | curated_dataset_viewer |
-| dak-setup | на проверке · файлы не включены | — |
-| dart-add-unit-test | на проверке · файлы не включены | — |
-| dart-build-cli-app | на проверке · файлы не включены | — |
-| dart-collect-coverage | на проверке · файлы не включены | — |
-| dart-fix-runtime-errors | на проверке · файлы не включены | — |
-| dart-generate-test-mocks | на проверке · файлы не включены | — |
-| dart-migrate-to-checks-package | на проверке · файлы не включены | — |
-| dart-resolve-package-conflicts | на проверке · файлы не включены | — |
-| dart-run-static-analysis | на проверке · файлы не включены | — |
-| dart-setup-ffi-assets | на проверке · файлы не включены | — |
-| dart-use-doc-examples | на проверке · файлы не включены | — |
-| dart-use-ffigen | на проверке · файлы не включены | — |
-| dart-use-path-package | на проверке · файлы не включены | — |
-| dart-use-pattern-matching | на проверке · файлы не включены | — |
-| dart-use-primary-constructors | на проверке · файлы не включены | — |
-| dart-write-documentation | на проверке · файлы не включены | — |
-| data-autocleaning | на проверке · файлы не включены | — |
-| database-design | на проверке · файлы не включены | — |
-| dataform-bigquery | на проверке · файлы не включены | — |
-| dataset-curator | на проверке · файлы не включены | dataset_curator |
-| dbt-bigquery | на проверке · файлы не включены | — |
-| debug-optimize-lcp | на проверке · файлы не включены | — |
-| debugging-strategies | на проверке · файлы не включены | — |
-| deep-research | на проверке · файлы не включены | — |
-| deepdive | на проверке · файлы не включены | — |
-| [dev-skills-skill-creator](../skills/dev-skills-skill-creator/SKILL.md) | в комплекте · Apache 2.0 | — |
-| discover-assets | на проверке · файлы не включены | — |
-| dispatching-parallel-agents | на проверке · файлы не включены | — |
-| docker-expert | на проверке · файлы не включены | — |
-| [docx](../skills/docx/SKILL.md) | в комплекте · Apache 2.0 | — |
-| [domain-modeling](../skills/domain-modeling/SKILL.md) | в комплекте · MIT | — |
-| enforcing-resource-attribution | на проверке · файлы не включены | — |
-| evidence-first-research | на проверке · файлы не включены | — |
-| executing-plans | на проверке · файлы не включены | — |
-| extension-to-functions-codebase | на проверке · файлы не включены | extension_to_functions_codebase |
-| federate-lakehouse-catalog | на проверке · файлы не включены | — |
-| find-skills | на проверке · файлы не включены | — |
-| finishing-a-development-branch | на проверке · файлы не включены | — |
-| firebase-ai-logic-basics | на проверке · файлы не включены | firebase_ai_logic_basics |
-| firebase-app-hosting-basics | на проверке · файлы не включены | firebase_app_hosting_basics |
-| firebase-auth-basics | на проверке · файлы не включены | firebase_auth_basics |
-| firebase-basics | на проверке · файлы не включены | firebase_basics |
-| firebase-crashlytics | на проверке · файлы не включены | firebase_crashlytics |
-| firebase-data-connect | на проверке · файлы не включены | firebase_data_connect_basics |
-| firebase-firestore | на проверке · файлы не включены | firebase_firestore |
-| firebase-hosting-basics | на проверке · файлы не включены | firebase_hosting_basics |
-| firebase-remote-config-basics | на проверке · файлы не включены | firebase_remote_config_basics |
-| firebase-security-rules-auditor | на проверке · файлы не включены | firebase_security_rules_auditor |
-| firestore-rules-creation | на проверке · файлы не включены | firestore_rules_creation |
-| flutter-add-integration-test | на проверке · файлы не включены | — |
-| flutter-add-widget-preview | на проверке · файлы не включены | — |
-| flutter-add-widget-test | на проверке · файлы не включены | — |
-| flutter-apply-architecture-best-practices | на проверке · файлы не включены | — |
-| flutter-build-responsive-layout | на проверке · файлы не включены | — |
-| flutter-fix-layout-issues | на проверке · файлы не включены | — |
-| flutter-implement-json-serialization | на проверке · файлы не включены | — |
-| flutter-setup-declarative-routing | на проверке · файлы не включены | — |
-| flutter-setup-localization | на проверке · файлы не включены | — |
-| flutter-use-http-package | на проверке · файлы не включены | — |
-| [frontend-design](../skills/frontend-design/SKILL.md) | в комплекте · Apache 2.0 | dev-skills-frontend-design |
-| gcp-composer-troubleshooting | на проверке · файлы не включены | — |
-| gcp-data-pipelines | на проверке · файлы не включены | — |
-| gcp-dataflow | на проверке · файлы не включены | — |
-| gcp-managed-airflow-dag-authoring | на проверке · файлы не включены | — |
-| gcp-managed-airflow-migrations | на проверке · файлы не включены | — |
-| gcp-managed-airflow-recommendations | на проверке · файлы не включены | — |
-| gcp-managed-spark-upgrades | на проверке · файлы не включены | — |
-| gcp-pipeline-orchestration | на проверке · файлы не включены | — |
-| gcp-pipeline-resource-provisioning | на проверке · файлы не включены | — |
-| gcp-spark | на проверке · файлы не включены | — |
-| gcp-spark-observability | на проверке · файлы не включены | — |
-| gcp-spark-troubleshooting | на проверке · файлы не включены | — |
-| gcs-security-assessment | на проверке · файлы не включены | — |
-| gemini-api-cli | на проверке · файлы не включены | — |
-| gemini-api-dev | на проверке · файлы не включены | — |
-| gemini-embeddings-rag | на проверке · файлы не включены | — |
-| gemini-live-api-dev | на проверке · файлы не включены | — |
-| gemini-omni-flash-api | на проверке · файлы не включены | — |
-| generative_ui | на проверке · файлы не включены | — |
-| genie-4-live-world | на проверке · файлы не включены | — |
-| git-advanced-workflows | на проверке · файлы не включены | — |
-| github | на проверке · файлы не включены | — |
-| google-cloud-storage-basics | на проверке · файлы не включены | — |
-| google-cloud-storage-bucket-architect | на проверке · файлы не включены | — |
-| google-cloud-storage-fuse | на проверке · файлы не включены | — |
-| google-maps-platform | на проверке · файлы не включены | google_maps_platform |
-| [grill-me](../skills/grill-me/SKILL.md) | в комплекте · MIT | — |
-| [grill-with-docs](../skills/grill-with-docs/SKILL.md) | в комплекте · MIT | — |
-| handoff | на проверке · файлы не включены | — |
-| hyperresearch | на проверке · файлы не включены | — |
-| inspect-in-devtools | на проверке · файлы не включены | — |
-| last30days | на проверке · файлы не включены | — |
-| [lesson-notes](../skills/lesson-notes/SKILL.md) | в комплекте · Qeron | — |
-| literature-search-arxiv | на проверке · файлы не включены | literature_search_arxiv |
-| literature-search-biorxiv | на проверке · файлы не включены | literature_search_biorxiv |
-| literature-search-europepmc | на проверке · файлы не включены | literature_search_europepmc |
-| literature-search-openalex | на проверке · файлы не включены | literature_search_openalex |
-| managing-python-dependencies | на проверке · файлы не включены | — |
-| map-ncbi-taxonomy | на проверке · файлы не включены | map_ncbi_taxonomy |
-| map-uberon | на проверке · файлы не включены | map_uberon |
-| mcp-app-development | на проверке · файлы не включены | — |
-| mcp-builder | на проверке · файлы не включены | — |
-| memory-leak-debugging | на проверке · файлы не включены | — |
-| migrate-agent-settings | на проверке · файлы не включены | — |
-| migrate-workflows | на проверке · файлы не включены | — |
-| ml-best-practices | на проверке · файлы не включены | — |
-| modern-web-guidance | на проверке · файлы не включены | — |
-| nextjs-app-router-patterns | на проверке · файлы не включены | — |
-| notebook-guidance | на проверке · файлы не включены | — |
-| opencode | на проверке · файлы не включены | — |
-| openfda-database | на проверке · файлы не включены | openfda_database |
-| paper-finder | на проверке · файлы не включены | paper_finder |
-| paper-processing | на проверке · файлы не включены | paper_processing |
-| [pdf](../skills/pdf/SKILL.md) | в комплекте · Apache 2.0 | — |
-| permissioned-github | на проверке · файлы не включены | — |
-| planning-with-files | на проверке · файлы не включены | — |
-| plugin | на проверке · файлы не включены | — |
-| postgresql | на проверке · файлы не включены | — |
-| postgresql-optimization | на проверке · файлы не включены | — |
-| predictingthepast | на проверке · файлы не включены | — |
-| prisma-expert | на проверке · файлы не включены | — |
-| [project-audit](../skills/project-audit/SKILL.md) | в комплекте · Qeron | — |
-| project-investigation-and-handoff | на проверке · файлы не включены | — |
-| [providertest](../skills/providertest/SKILL.md) | в комплекте · Qeron | — |
-| pubmed-database | на проверке · файлы не включены | pubmed_database |
-| python-patterns | на проверке · файлы не включены | — |
-| react-best-practices | на проверке · файлы не включены | — |
-| receiving-code-review | на проверке · файлы не включены | — |
-| [rephrase](../skills/rephrase/SKILL.md) | в комплекте · Qeron | — |
-| report | на проверке · файлы не включены | — |
-| requesting-code-review | на проверке · файлы не включены | — |
-| research | на проверке · файлы не включены | — |
-| resolving-mcp-region-configs | на проверке · файлы не включены | — |
-| run-workflow | на проверке · файлы не включены | — |
-| schema-mapping | на проверке · файлы не включены | — |
-| science-overview | на проверке · файлы не включены | science_overview |
-| setup-matt-pocock-skills | на проверке · файлы не включены | — |
-| skill-creator | на проверке · файлы не включены | — |
-| sonar-analyze | на проверке · файлы не включены | — |
-| sonar-coverage | на проверке · файлы не включены | — |
-| sonar-dependency-risks | на проверке · файлы не включены | — |
-| sonar-duplication | на проверке · файлы не включены | — |
-| sonar-fix-issue | на проверке · файлы не включены | — |
-| sonar-integrate | на проверке · файлы не включены | — |
-| sonar-list-issues | на проверке · файлы не включены | — |
-| sonar-list-projects | на проверке · файлы не включены | — |
-| sonar-quality-gate | на проверке · файлы не включены | — |
-| subagent-driven-development | на проверке · файлы не включены | — |
-| swarm | на проверке · файлы не включены | native_swarm |
-| swarm_monitor | на проверке · файлы не включены | — |
-| swarm_narrator | на проверке · файлы не включены | — |
-| swarm_pane | на проверке · файлы не включены | — |
-| systematic-debugging | на проверке · файлы не включены | — |
-| telegram-bot-builder | на проверке · файлы не включены | — |
-| telegram-mini-app | на проверке · файлы не включены | — |
-| test-driven-development | на проверке · файлы не включены | — |
-| to-spec | на проверке · файлы не включены | — |
-| to-tickets | на проверке · файлы не включены | — |
-| troubleshooting | на проверке · файлы не включены | — |
-| typescript-pro | на проверке · файлы не включены | — |
-| ui-plugin-navigation | на проверке · файлы не включены | — |
-| ui-ux-pro-max | на проверке · файлы не включены | — |
-| unlazy | на проверке · файлы не включены | — |
-| using-git-worktrees | на проверке · файлы не включены | — |
-| using-superpowers | на проверке · файлы не включены | — |
-| uv | на проверке · файлы не включены | — |
-| verification-before-completion | на проверке · файлы не включены | superpowers-verification-before-completion |
-| visualize | на проверке · файлы не включены | — |
-| wayfinder | на проверке · файлы не включены | — |
-| web-design-guidelines | на проверке · файлы не включены | — |
-| workflow-skill-creator | на проверке · файлы не включены | workflow_skill_creator |
-| writing-plans | на проверке · файлы не включены | — |
-| writing-skills | на проверке · файлы не включены | — |
-| xcode-project-setup | на проверке · файлы не включены | xcode_project_setup |
-| [xlsx](../skills/xlsx/SKILL.md) | в комплекте · Apache 2.0 | — |
+| Скилл | Статус | Источник | Имена точных копий |
+| --- | --- | --- | --- |
+| a11y-debugging | на проверке · файлы не включены | — | — |
+| [accidental-data-loss-prevention](../skills/accidental-data-loss-prevention/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/accidental-data-loss-prevention/SKILL.md) | — |
+| agy-customizations | на проверке · файлы не включены | — | — |
+| android-cli | на проверке · файлы не включены | — | — |
+| android-cli-plugin | на проверке · файлы не включены | — | — |
+| android-device-hub | на проверке · файлы не включены | — | device-hub |
+| antigravity-guide | на проверке · файлы не включены | — | antigravity_guide |
+| api-design-principles | на проверке · файлы не включены | — | — |
+| api-documentation | на проверке · файлы не включены | — | — |
+| api-provider-diagnostics | на проверке · файлы не включены | — | — |
+| api-security | на проверке · файлы не включены | — | — |
+| api-security-best-practices | на проверке · файлы не включены | — | — |
+| architecture-decision-records | на проверке · файлы не включены | — | — |
+| async-python-patterns | на проверке · файлы не включены | — | — |
+| automation | на проверке · файлы не включены | — | — |
+| bash-pro | на проверке · файлы не включены | — | — |
+| [bigquery-ai-ml](../skills/bigquery-ai-ml/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-ai-ml/SKILL.md) | — |
+| [bigquery-bigframes](../skills/bigquery-bigframes/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-bigframes/SKILL.md) | — |
+| [bigquery-data-transfer-service](../skills/bigquery-data-transfer-service/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-data-transfer-service/SKILL.md) | — |
+| [bigquery-graph-author](../skills/bigquery-graph-author/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-graph-author/SKILL.md) | — |
+| [bigquery-graph-query](../skills/bigquery-graph-query/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-graph-query/SKILL.md) | — |
+| [bigquery-observability](../skills/bigquery-observability/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-observability/SKILL.md) | — |
+| [bigquery-optimization](../skills/bigquery-optimization/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-optimization/SKILL.md) | — |
+| bigquery-troubleshooting | на проверке · файлы не включены | — | — |
+| [bigtable-basics](../skills/bigtable-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigtable-basics/SKILL.md) | — |
+| blender | на проверке · файлы не включены | — | — |
+| [brainstorming](../skills/brainstorming/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) | — |
+| browser | на проверке · файлы не включены | — | — |
+| [building-data-apps](../skills/building-data-apps/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/building-data-apps/SKILL.md) | — |
+| chrome-devtools | на проверке · файлы не включены | — | — |
+| chrome-extensions | на проверке · файлы не включены | — | — |
+| citation-check-viewer | на проверке · файлы не включены | — | citation_check_viewer |
+| citation-checker | на проверке · файлы не включены | — | citation_checker |
+| clean-code | на проверке · файлы не включены | — | — |
+| clinical-trials-database | на проверке · файлы не включены | — | clinical_trials_database |
+| [cloud-databases-onboarding](../skills/cloud-databases-onboarding/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/cloud-databases-onboarding/SKILL.md) | — |
+| code-review-excellence | на проверке · файлы не включены | — | — |
+| compose-preview | на проверке · файлы не включены | — | — |
+| concise-planning | на проверке · файлы не включены | — | — |
+| context7-mcp | на проверке · файлы не включены | — | — |
+| conversations | на проверке · файлы не включены | — | — |
+| cookie-debugging | на проверке · файлы не включены | — | — |
+| credentials | на проверке · файлы не включены | — | — |
+| [curate-context](../skills/curate-context/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/curate-context/SKILL.md) | — |
+| curated-dataset-viewer | на проверке · файлы не включены | — | curated_dataset_viewer |
+| dak-setup | на проверке · файлы не включены | — | — |
+| [dart-add-unit-test](../skills/dart-add-unit-test/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-add-unit-test/SKILL.md) | — |
+| [dart-build-cli-app](../skills/dart-build-cli-app/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-build-cli-app/SKILL.md) | — |
+| [dart-collect-coverage](../skills/dart-collect-coverage/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-collect-coverage/SKILL.md) | — |
+| [dart-fix-runtime-errors](../skills/dart-fix-runtime-errors/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-fix-runtime-errors/SKILL.md) | — |
+| [dart-generate-test-mocks](../skills/dart-generate-test-mocks/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-generate-test-mocks/SKILL.md) | — |
+| [dart-migrate-to-checks-package](../skills/dart-migrate-to-checks-package/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-migrate-to-checks-package/SKILL.md) | — |
+| [dart-resolve-package-conflicts](../skills/dart-resolve-package-conflicts/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-resolve-package-conflicts/SKILL.md) | — |
+| [dart-run-static-analysis](../skills/dart-run-static-analysis/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-run-static-analysis/SKILL.md) | — |
+| [dart-setup-ffi-assets](../skills/dart-setup-ffi-assets/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-setup-ffi-assets/SKILL.md) | — |
+| [dart-use-doc-examples](../skills/dart-use-doc-examples/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-use-doc-examples/SKILL.md) | — |
+| [dart-use-ffigen](../skills/dart-use-ffigen/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-use-ffigen/SKILL.md) | — |
+| [dart-use-path-package](../skills/dart-use-path-package/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-use-path-package/SKILL.md) | — |
+| [dart-use-pattern-matching](../skills/dart-use-pattern-matching/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-use-pattern-matching/SKILL.md) | — |
+| [dart-use-primary-constructors](../skills/dart-use-primary-constructors/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-use-primary-constructors/SKILL.md) | — |
+| [dart-write-documentation](../skills/dart-write-documentation/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/dart-write-documentation/SKILL.md) | — |
+| [data-autocleaning](../skills/data-autocleaning/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/data-autocleaning/SKILL.md) | — |
+| database-design | на проверке · файлы не включены | — | — |
+| [dataform-bigquery](../skills/dataform-bigquery/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/dataform-bigquery/SKILL.md) | — |
+| dataset-curator | на проверке · файлы не включены | — | dataset_curator |
+| [dbt-bigquery](../skills/dbt-bigquery/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/dbt-bigquery/SKILL.md) | — |
+| debug-optimize-lcp | на проверке · файлы не включены | — | — |
+| debugging-strategies | на проверке · файлы не включены | — | — |
+| deep-research | на проверке · файлы не включены | — | — |
+| deepdive | на проверке · файлы не включены | — | — |
+| [dev-skills-skill-creator](../skills/dev-skills-skill-creator/SKILL.md) | Apache-2.0 | — | — |
+| [discover-assets](../skills/discover-assets/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/discover-assets/SKILL.md) | — |
+| [dispatching-parallel-agents](../skills/dispatching-parallel-agents/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md) | — |
+| docker-expert | на проверке · файлы не включены | — | — |
+| [docx](../skills/docx/SKILL.md) | Apache-2.0 | — | — |
+| [domain-modeling](../skills/domain-modeling/SKILL.md) | MIT | — | — |
+| [enforcing-resource-attribution](../skills/enforcing-resource-attribution/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/enforcing-resource-attribution/SKILL.md) | — |
+| evidence-first-research | на проверке · файлы не включены | — | — |
+| [executing-plans](../skills/executing-plans/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans/SKILL.md) | — |
+| [extension-to-functions-codebase](../skills/extension-to-functions-codebase/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/extension-to-functions-codebase/SKILL.md) | extension_to_functions_codebase |
+| [federate-lakehouse-catalog](../skills/federate-lakehouse-catalog/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/federate-lakehouse-catalog/SKILL.md) | — |
+| [find-skills](../skills/find-skills/SKILL.md) | MIT | [исходник](https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/skills/find-skills/SKILL.md) | — |
+| finishing-a-development-branch | на проверке · файлы не включены | — | — |
+| firebase-ai-logic-basics | на проверке · файлы не включены | — | firebase_ai_logic_basics |
+| firebase-app-hosting-basics | на проверке · файлы не включены | — | firebase_app_hosting_basics |
+| [firebase-auth-basics](../skills/firebase-auth-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-auth-basics/SKILL.md) | firebase_auth_basics |
+| [firebase-basics](../skills/firebase-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google/skills/blob/76796dd0831c801f733a3d9af502adfd2e1fc7a2/skills/cloud/firebase-basics/SKILL.md) | firebase_basics |
+| firebase-crashlytics | на проверке · файлы не включены | — | firebase_crashlytics |
+| [firebase-data-connect](../skills/firebase-data-connect/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-data-connect-basics/SKILL.md) | firebase_data_connect_basics |
+| [firebase-firestore](../skills/firebase-firestore/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-firestore/SKILL.md) | firebase_firestore |
+| [firebase-hosting-basics](../skills/firebase-hosting-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-hosting-basics/SKILL.md) | firebase_hosting_basics |
+| [firebase-remote-config-basics](../skills/firebase-remote-config-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-remote-config-basics/SKILL.md) | firebase_remote_config_basics |
+| [firebase-security-rules-auditor](../skills/firebase-security-rules-auditor/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-security-rules-auditor/SKILL.md) | firebase_security_rules_auditor |
+| [firestore-rules-creation](../skills/firestore-rules-creation/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firestore-rules-creation/SKILL.md) | firestore_rules_creation |
+| [flutter-add-integration-test](../skills/flutter-add-integration-test/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-add-integration-test/SKILL.md) | — |
+| [flutter-add-widget-preview](../skills/flutter-add-widget-preview/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-add-widget-preview/SKILL.md) | — |
+| [flutter-add-widget-test](../skills/flutter-add-widget-test/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-add-widget-test/SKILL.md) | — |
+| [flutter-apply-architecture-best-practices](../skills/flutter-apply-architecture-best-practices/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-apply-architecture-best-practices/SKILL.md) | — |
+| [flutter-build-responsive-layout](../skills/flutter-build-responsive-layout/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-build-responsive-layout/SKILL.md) | — |
+| [flutter-fix-layout-issues](../skills/flutter-fix-layout-issues/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-fix-layout-issues/SKILL.md) | — |
+| [flutter-implement-json-serialization](../skills/flutter-implement-json-serialization/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-implement-json-serialization/SKILL.md) | — |
+| [flutter-setup-declarative-routing](../skills/flutter-setup-declarative-routing/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-setup-declarative-routing/SKILL.md) | — |
+| [flutter-setup-localization](../skills/flutter-setup-localization/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-setup-localization/SKILL.md) | — |
+| [flutter-use-http-package](../skills/flutter-use-http-package/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/skills/flutter-use-http-package/SKILL.md) | — |
+| [frontend-design](../skills/frontend-design/SKILL.md) | Apache-2.0 | — | dev-skills-frontend-design |
+| [gcp-composer-troubleshooting](../skills/gcp-composer-troubleshooting/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-composer-troubleshooting/SKILL.md) | — |
+| [gcp-data-pipelines](../skills/gcp-data-pipelines/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-data-pipelines/SKILL.md) | — |
+| [gcp-dataflow](../skills/gcp-dataflow/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-dataflow/SKILL.md) | — |
+| [gcp-managed-airflow-dag-authoring](../skills/gcp-managed-airflow-dag-authoring/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-managed-airflow-dag-authoring/SKILL.md) | — |
+| [gcp-managed-airflow-migrations](../skills/gcp-managed-airflow-migrations/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-managed-airflow-migrations/SKILL.md) | — |
+| [gcp-managed-airflow-recommendations](../skills/gcp-managed-airflow-recommendations/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-managed-airflow-recommendations/SKILL.md) | — |
+| gcp-managed-spark-upgrades | на проверке · файлы не включены | — | — |
+| gcp-pipeline-orchestration | на проверке · файлы не включены | — | — |
+| gcp-pipeline-resource-provisioning | на проверке · файлы не включены | — | — |
+| [gcp-spark](../skills/gcp-spark/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-spark/SKILL.md) | — |
+| [gcp-spark-observability](../skills/gcp-spark-observability/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcp-spark-observability/SKILL.md) | — |
+| gcp-spark-troubleshooting | на проверке · файлы не включены | — | — |
+| [gcs-security-assessment](../skills/gcs-security-assessment/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/gcs-security-assessment/SKILL.md) | — |
+| [gemini-api-cli](../skills/gemini-api-cli/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-api-cli/SKILL.md) | — |
+| gemini-api-dev | на проверке · файлы не включены | — | — |
+| [gemini-embeddings-rag](../skills/gemini-embeddings-rag/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-embeddings-rag/SKILL.md) | — |
+| [gemini-live-api-dev](../skills/gemini-live-api-dev/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-live-api-dev/SKILL.md) | — |
+| [gemini-omni-flash-api](../skills/gemini-omni-flash-api/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md) | — |
+| generative_ui | на проверке · файлы не включены | — | — |
+| [genie-4-live-world](../skills/genie-4-live-world/SKILL.md) | Apache-2.0 | [исходник](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md) | — |
+| git-advanced-workflows | на проверке · файлы не включены | — | — |
+| github | на проверке · файлы не включены | — | — |
+| [google-cloud-storage-basics](../skills/google-cloud-storage-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/google-cloud-storage-basics/SKILL.md) | — |
+| [google-cloud-storage-bucket-architect](../skills/google-cloud-storage-bucket-architect/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/google-cloud-storage-bucket-architect/SKILL.md) | — |
+| [google-cloud-storage-fuse](../skills/google-cloud-storage-fuse/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/google-cloud-storage-fuse/SKILL.md) | — |
+| google-maps-platform | на проверке · файлы не включены | — | google_maps_platform |
+| [grill-me](../skills/grill-me/SKILL.md) | MIT | — | — |
+| [grill-with-docs](../skills/grill-with-docs/SKILL.md) | MIT | — | — |
+| [handoff](../skills/handoff/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/handoff/SKILL.md) | — |
+| hyperresearch | на проверке · файлы не включены | — | — |
+| inspect-in-devtools | на проверке · файлы не включены | — | — |
+| last30days | на проверке · файлы не включены | — | — |
+| [lesson-notes](../skills/lesson-notes/SKILL.md) | Qeron | — | — |
+| literature-search-arxiv | на проверке · файлы не включены | — | literature_search_arxiv |
+| literature-search-biorxiv | на проверке · файлы не включены | — | literature_search_biorxiv |
+| literature-search-europepmc | на проверке · файлы не включены | — | literature_search_europepmc |
+| literature-search-openalex | на проверке · файлы не включены | — | literature_search_openalex |
+| [managing-python-dependencies](../skills/managing-python-dependencies/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/managing-python-dependencies/SKILL.md) | — |
+| map-ncbi-taxonomy | на проверке · файлы не включены | — | map_ncbi_taxonomy |
+| map-uberon | на проверке · файлы не включены | — | map_uberon |
+| mcp-app-development | на проверке · файлы не включены | — | — |
+| mcp-builder | на проверке · файлы не включены | — | — |
+| memory-leak-debugging | на проверке · файлы не включены | — | — |
+| migrate-agent-settings | на проверке · файлы не включены | — | — |
+| migrate-workflows | на проверке · файлы не включены | — | — |
+| [ml-best-practices](../skills/ml-best-practices/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/ml-best-practices/SKILL.md) | — |
+| modern-web-guidance | на проверке · файлы не включены | — | — |
+| nextjs-app-router-patterns | на проверке · файлы не включены | — | — |
+| notebook-guidance | на проверке · файлы не включены | — | — |
+| opencode | на проверке · файлы не включены | — | — |
+| openfda-database | на проверке · файлы не включены | — | openfda_database |
+| paper-finder | на проверке · файлы не включены | — | paper_finder |
+| paper-processing | на проверке · файлы не включены | — | paper_processing |
+| [pdf](../skills/pdf/SKILL.md) | Apache-2.0 | — | — |
+| permissioned-github | на проверке · файлы не включены | — | — |
+| planning-with-files | на проверке · файлы не включены | — | — |
+| plugin | на проверке · файлы не включены | — | — |
+| postgresql | на проверке · файлы не включены | — | — |
+| postgresql-optimization | на проверке · файлы не включены | — | — |
+| predictingthepast | на проверке · файлы не включены | — | — |
+| prisma-expert | на проверке · файлы не включены | — | — |
+| [project-audit](../skills/project-audit/SKILL.md) | Qeron | — | — |
+| project-investigation-and-handoff | на проверке · файлы не включены | — | — |
+| [providertest](../skills/providertest/SKILL.md) | Qeron | — | — |
+| pubmed-database | на проверке · файлы не включены | — | pubmed_database |
+| python-patterns | на проверке · файлы не включены | — | — |
+| react-best-practices | на проверке · файлы не включены | — | — |
+| [receiving-code-review](../skills/receiving-code-review/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md) | — |
+| [rephrase](../skills/rephrase/SKILL.md) | Qeron | — | — |
+| report | на проверке · файлы не включены | — | — |
+| requesting-code-review | на проверке · файлы не включены | — | — |
+| [research](../skills/research/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/research/SKILL.md) | — |
+| [resolving-mcp-region-configs](../skills/resolving-mcp-region-configs/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/resolving-mcp-region-configs/SKILL.md) | — |
+| run-workflow | на проверке · файлы не включены | — | — |
+| [schema-mapping](../skills/schema-mapping/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/schema-mapping/SKILL.md) | — |
+| science-overview | на проверке · файлы не включены | — | science_overview |
+| [setup-matt-pocock-skills](../skills/setup-matt-pocock-skills/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/setup-matt-pocock-skills/SKILL.md) | — |
+| skill-creator | на проверке · файлы не включены | — | — |
+| sonar-analyze | на проверке · файлы не включены | — | — |
+| sonar-coverage | на проверке · файлы не включены | — | — |
+| sonar-dependency-risks | на проверке · файлы не включены | — | — |
+| sonar-duplication | на проверке · файлы не включены | — | — |
+| sonar-fix-issue | на проверке · файлы не включены | — | — |
+| sonar-integrate | на проверке · файлы не включены | — | — |
+| sonar-list-issues | на проверке · файлы не включены | — | — |
+| sonar-list-projects | на проверке · файлы не включены | — | — |
+| sonar-quality-gate | на проверке · файлы не включены | — | — |
+| subagent-driven-development | на проверке · файлы не включены | — | — |
+| swarm | на проверке · файлы не включены | — | native_swarm |
+| swarm_monitor | на проверке · файлы не включены | — | — |
+| swarm_narrator | на проверке · файлы не включены | — | — |
+| swarm_pane | на проверке · файлы не включены | — | — |
+| [systematic-debugging](../skills/systematic-debugging/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) | — |
+| telegram-bot-builder | на проверке · файлы не включены | — | — |
+| telegram-mini-app | на проверке · файлы не включены | — | — |
+| [test-driven-development](../skills/test-driven-development/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md) | — |
+| [to-spec](../skills/to-spec/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-spec/SKILL.md) | — |
+| [to-tickets](../skills/to-tickets/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-tickets/SKILL.md) | — |
+| troubleshooting | на проверке · файлы не включены | — | — |
+| typescript-pro | на проверке · файлы не включены | — | — |
+| ui-plugin-navigation | на проверке · файлы не включены | — | — |
+| ui-ux-pro-max | на проверке · файлы не включены | — | — |
+| unlazy | на проверке · файлы не включены | — | — |
+| using-git-worktrees | на проверке · файлы не включены | — | — |
+| [using-superpowers](../skills/using-superpowers/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md) | — |
+| uv | на проверке · файлы не включены | — | — |
+| [verification-before-completion](../skills/verification-before-completion/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) | superpowers-verification-before-completion |
+| visualize | на проверке · файлы не включены | — | — |
+| [wayfinder](../skills/wayfinder/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md) | — |
+| web-design-guidelines | на проверке · файлы не включены | — | — |
+| workflow-skill-creator | на проверке · файлы не включены | — | workflow_skill_creator |
+| [writing-plans](../skills/writing-plans/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md) | — |
+| writing-skills | на проверке · файлы не включены | — | — |
+| [xcode-project-setup](../skills/xcode-project-setup/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/xcode-project-setup/SKILL.md) | xcode_project_setup |
+| [xlsx](../skills/xlsx/SKILL.md) | Apache-2.0 | — | — |
 
 У android-cli и android-cli-plugin одинаковые инструкции, но разные дополнительные файлы. Оба сохранены как кандидаты; устанавливать их вместе по умолчанию не нужно.
