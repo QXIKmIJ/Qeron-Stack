@@ -13,12 +13,12 @@
 | antigravity-guide | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://antigravity.google/docs/build-with-google/) | antigravity_guide |
 | [api-design-principles](../skills/api-design-principles/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-design-principles/SKILL.md) | — |
 | [api-documentation](../skills/api-documentation/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-documentation/SKILL.md) | — |
-| api-provider-diagnostics | на проверке · файлы не включены | — | — |
-| api-security | на проверке · файлы не включены | — | — |
+| [api-provider-diagnostics](../skills/api-provider-diagnostics/SKILL.md) | Qeron | Создан для QXIK_mIJ в Kelivo, авторство подтверждено владельцем | — |
+| api-security | отложен · файлы не включены | — | — |
 | [api-security-best-practices](../skills/api-security-best-practices/SKILL.md) | CC-BY-4.0 | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/api-security-best-practices/SKILL.md) | — |
 | [architecture-decision-records](../skills/architecture-decision-records/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/architecture-decision-records/SKILL.md) | — |
 | [async-python-patterns](../skills/async-python-patterns/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/async-python-patterns/SKILL.md) | — |
-| automation | на проверке · файлы не включены | — | — |
+| automation | отложен · файлы не включены | — | — |
 | [bash-pro](../skills/bash-pro/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/bash-pro/SKILL.md) | — |
 | [bigquery-ai-ml](../skills/bigquery-ai-ml/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-ai-ml/SKILL.md) | — |
 | [bigquery-bigframes](../skills/bigquery-bigframes/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-bigframes/SKILL.md) | — |
@@ -29,7 +29,7 @@
 | [bigquery-optimization](../skills/bigquery-optimization/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-optimization/SKILL.md) | — |
 | [bigquery-troubleshooting](../skills/bigquery-troubleshooting/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigquery-troubleshooting/SKILL.md) | — |
 | [bigtable-basics](../skills/bigtable-basics/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/bigtable-basics/SKILL.md) | — |
-| blender | на проверке · файлы не включены | — | — |
+| blender | отложен · файлы не включены | — | — |
 | [brainstorming](../skills/brainstorming/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) | — |
 | browser | документация оригинального инструмента · файлы не включены | [официальный источник](https://antigravity.google/docs/commands/browser/) | — |
 | [building-data-apps](../skills/building-data-apps/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/building-data-apps/SKILL.md) | — |
@@ -44,9 +44,9 @@
 | compose-preview | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://antigravity.google/docs/build-with-google/) | — |
 | [concise-planning](../skills/concise-planning/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/concise-planning/SKILL.md) | — |
 | context7-mcp | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/upstash/context7) | — |
-| conversations | на проверке · файлы не включены | — | — |
-| cookie-debugging | на проверке · файлы не включены | — | — |
-| credentials | на проверке · файлы не включены | — | — |
+| conversations | отложен · файлы не включены | — | — |
+| cookie-debugging | отложен · файлы не включены | — | — |
+| credentials | отложен · файлы не включены | — | — |
 | [curate-context](../skills/curate-context/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/curate-context/SKILL.md) | — |
 | curated-dataset-viewer | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | curated_dataset_viewer |
 | [dak-setup](../skills/dak-setup/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/dak-setup/SKILL.md) | — |
@@ -72,8 +72,8 @@
 | [dbt-bigquery](../skills/dbt-bigquery/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/dbt-bigquery/SKILL.md) | — |
 | [debug-optimize-lcp](../skills/debug-optimize-lcp/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/debug-optimize-lcp/SKILL.md) | — |
 | [debugging-strategies](../skills/debugging-strategies/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/debugging-strategies/SKILL.md) | — |
-| deep-research | на проверке · файлы не включены | — | — |
-| deepdive | на проверке · файлы не включены | — | — |
+| deep-research | отложен · файлы не включены | — | — |
+| deepdive | отложен · файлы не включены | — | — |
 | [dev-skills-skill-creator](../skills/dev-skills-skill-creator/SKILL.md) | Apache-2.0 | — | — |
 | [discover-assets](../skills/discover-assets/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/discover-assets/SKILL.md) | — |
 | [dispatching-parallel-agents](../skills/dispatching-parallel-agents/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md) | — |
@@ -81,7 +81,7 @@
 | [docx](../skills/docx/SKILL.md) | Apache-2.0 | — | — |
 | [domain-modeling](../skills/domain-modeling/SKILL.md) | MIT | — | — |
 | [enforcing-resource-attribution](../skills/enforcing-resource-attribution/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/enforcing-resource-attribution/SKILL.md) | — |
-| evidence-first-research | на проверке · файлы не включены | — | — |
+| evidence-first-research | отложен · файлы не включены | — | — |
 | [executing-plans](../skills/executing-plans/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans/SKILL.md) | — |
 | [extension-to-functions-codebase](../skills/extension-to-functions-codebase/SKILL.md) | Apache-2.0 | [исходник](https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/extension-to-functions-codebase/SKILL.md) | extension_to_functions_codebase |
 | [federate-lakehouse-catalog](../skills/federate-lakehouse-catalog/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/federate-lakehouse-catalog/SKILL.md) | — |
@@ -153,7 +153,7 @@
 | [mcp-builder](../skills/mcp-builder/SKILL.md) | Apache-2.0 | [исходник](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md) | — |
 | [memory-leak-debugging](../skills/memory-leak-debugging/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/memory-leak-debugging/SKILL.md) | — |
 | migrate-agent-settings | документация оригинального инструмента · файлы не включены | [официальный источник](https://antigravity.google/docs/cli/reference/) | — |
-| migrate-workflows | на проверке · файлы не включены | — | — |
+| migrate-workflows | отложен · файлы не включены | — | — |
 | [ml-best-practices](../skills/ml-best-practices/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/ml-best-practices/SKILL.md) | — |
 | [modern-web-guidance](../skills/modern-web-guidance/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md) | — |
 | [nextjs-app-router-patterns](../skills/nextjs-app-router-patterns/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/nextjs-app-router-patterns/SKILL.md) | — |
@@ -163,7 +163,7 @@
 | paper-finder | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | paper_finder |
 | paper-processing | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | paper_processing |
 | [pdf](../skills/pdf/SKILL.md) | Apache-2.0 | — | — |
-| permissioned-github | на проверке · файлы не включены | — | — |
+| permissioned-github | отложен · файлы не включены | — | — |
 | [planning-with-files](../skills/planning-with-files/SKILL.md) | MIT | [исходник](https://github.com/OthmanAdi/planning-with-files/blob/649f84280672737ae82a93fbf9228352f22524cf/skills/planning-with-files/SKILL.md) | — |
 | plugin | документация оригинального инструмента · файлы не включены | [официальный источник](https://antigravity.google/docs/plugins/) | — |
 | [postgresql](../skills/postgresql/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/postgresql/SKILL.md) | — |
@@ -171,22 +171,22 @@
 | predictingthepast | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/google-deepmind/science-skills/tree/main/skills/predictingthepast) | — |
 | [prisma-expert](../skills/prisma-expert/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/prisma-expert/SKILL.md) | — |
 | [project-audit](../skills/project-audit/SKILL.md) | Qeron | — | — |
-| project-investigation-and-handoff | на проверке · файлы не включены | — | — |
+| project-investigation-and-handoff | отложен · файлы не включены | — | — |
 | [providertest](../skills/providertest/SKILL.md) | Qeron | — | — |
 | [pubmed-database](../skills/pubmed-database/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubmed_database/SKILL.md) | pubmed_database |
 | [python-patterns](../skills/python-patterns/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/python-patterns/SKILL.md) | — |
 | [react-best-practices](../skills/react-best-practices/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/react-best-practices/SKILL.md) | — |
 | [receiving-code-review](../skills/receiving-code-review/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md) | — |
 | [rephrase](../skills/rephrase/SKILL.md) | Qeron | — | — |
-| report | на проверке · файлы не включены | — | — |
+| report | отложен · файлы не включены | — | — |
 | [requesting-code-review](../skills/requesting-code-review/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md) | — |
 | [research](../skills/research/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/research/SKILL.md) | — |
 | [resolving-mcp-region-configs](../skills/resolving-mcp-region-configs/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/resolving-mcp-region-configs/SKILL.md) | — |
-| run-workflow | на проверке · файлы не включены | — | — |
+| run-workflow | отложен · файлы не включены | — | — |
 | [schema-mapping](../skills/schema-mapping/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/schema-mapping/SKILL.md) | — |
 | science-overview | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | science_overview |
 | [setup-matt-pocock-skills](../skills/setup-matt-pocock-skills/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/setup-matt-pocock-skills/SKILL.md) | — |
-| skill-creator | вариант без копии · пересечение имён | [поставляемый skill-creator](../skills/dev-skills-skill-creator/SKILL.md) | — |
+| skill-creator | Вариант Kelivo исключён | [Поставляемый вариант dev-skills](../skills/dev-skills-skill-creator/SKILL.md) | — |
 | sonar-analyze | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66) | — |
 | sonar-coverage | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66) | — |
 | sonar-dependency-risks | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66) | — |
@@ -198,9 +198,9 @@
 | sonar-quality-gate | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/SonarSource/sonarqube-agent-plugins/tree/96fcef95b27e45f293ecca69634c4993a81f4e66) | — |
 | [subagent-driven-development](../skills/subagent-driven-development/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md) | — |
 | swarm | документация оригинального инструмента · файлы не включены | [официальный источник](https://antigravity.google/docs/cheatsheet/) | native_swarm |
-| swarm_monitor | на проверке · файлы не включены | — | — |
-| swarm_narrator | на проверке · файлы не включены | — | — |
-| swarm_pane | на проверке · файлы не включены | — | — |
+| swarm_monitor | отложен · файлы не включены | — | — |
+| swarm_narrator | отложен · файлы не включены | — | — |
+| swarm_pane | отложен · файлы не включены | — | — |
 | [systematic-debugging](../skills/systematic-debugging/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) | — |
 | [telegram-bot-builder](../skills/telegram-bot-builder/SKILL.md) | Apache-2.0 upstream / CC-BY-4.0 collection notices | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/telegram-bot-builder/SKILL.md) | — |
 | [telegram-mini-app](../skills/telegram-mini-app/SKILL.md) | Apache-2.0 upstream / CC-BY-4.0 collection notices | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/telegram-mini-app/SKILL.md) | — |
@@ -209,14 +209,14 @@
 | [to-tickets](../skills/to-tickets/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-tickets/SKILL.md) | — |
 | [troubleshooting](../skills/troubleshooting/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/troubleshooting/SKILL.md) | — |
 | [typescript-pro](../skills/typescript-pro/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/typescript-pro/SKILL.md) | — |
-| ui-plugin-navigation | на проверке · файлы не включены | — | — |
+| ui-plugin-navigation | отложен · файлы не включены | — | — |
 | [ui-ux-pro-max](../skills/ui-ux-pro-max/SKILL.md) | MIT | [исходник](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/ui-ux-pro-max/SKILL.md) | — |
 | [unlazy](../skills/unlazy/SKILL.md) | MIT | [исходник](https://github.com/Leonxlnx/unlazy/blob/3abcc662f80b8b16cb98aad7a8aaeec50b978ad4/SKILL.md) | — |
 | [using-git-worktrees](../skills/using-git-worktrees/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md) | — |
 | [using-superpowers](../skills/using-superpowers/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md) | — |
 | [uv](../skills/uv/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uv/SKILL.md) | — |
 | [verification-before-completion](../skills/verification-before-completion/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) | superpowers-verification-before-completion |
-| visualize | на проверке · файлы не включены | — | — |
+| visualize | отложен · файлы не включены | — | — |
 | [wayfinder](../skills/wayfinder/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md) | — |
 | web-design-guidelines | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | — |
 | [workflow-skill-creator](../skills/workflow-skill-creator/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/workflow_skill_creator/SKILL.md) | workflow_skill_creator |

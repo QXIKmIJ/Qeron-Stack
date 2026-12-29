@@ -1,11 +1,11 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.7",
+  "version": "A-0.1.8",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 162,
-  "unbundled_skill_candidates": 58,
+  "bundled_skills": 163,
+  "unbundled_skill_candidates": 57,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -86,14 +86,15 @@
     },
     {
       "id": "api-provider-diagnostics",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Qeron",
+      "aliases": [],
+      "source_note": "Original skill created in Kelivo for QXIK_mIJ; origin confirmed by the owner."
     },
     {
       "id": "api-security",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -126,7 +127,7 @@
     {
       "id": "automation",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -222,7 +223,7 @@
     {
       "id": "blender",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -348,19 +349,19 @@
     {
       "id": "conversations",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
       "id": "cookie-debugging",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
       "id": "credentials",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -591,13 +592,13 @@
     {
       "id": "deep-research",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
       "id": "deepdive",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -657,7 +658,7 @@
     {
       "id": "evidence-first-research",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1316,7 +1317,7 @@
     {
       "id": "migrate-workflows",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1400,7 +1401,7 @@
     {
       "id": "permissioned-github",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1462,7 +1463,7 @@
     {
       "id": "project-investigation-and-handoff",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1518,7 +1519,7 @@
     {
       "id": "report",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1551,7 +1552,7 @@
     {
       "id": "run-workflow",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1584,7 +1585,7 @@
     {
       "id": "skill-creator",
       "included": false,
-      "status": "same native name as bundled dev-skills-skill-creator; archived variant not duplicated",
+      "status": "excluded Kelivo variant; bundled dev-skills variant retained",
       "aliases": [],
       "related_bundle": "skills/dev-skills-skill-creator/SKILL.md"
     },
@@ -1672,19 +1673,19 @@
     {
       "id": "swarm_monitor",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
       "id": "swarm_narrator",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
       "id": "swarm_pane",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1762,7 +1763,7 @@
     {
       "id": "ui-plugin-navigation",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
@@ -1824,7 +1825,7 @@
     {
       "id": "visualize",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "deferred per owner; no bundled files",
       "aliases": []
     },
     {
