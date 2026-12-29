@@ -1,11 +1,11 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.3",
+  "version": "A-0.1.4",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 122,
-  "unbundled_skill_candidates": 98,
+  "bundled_skills": 136,
+  "unbundled_skill_candidates": 84,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -34,31 +34,37 @@
     },
     {
       "id": "android-cli",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0",
+      "aliases": [],
+      "source": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/devtools/android-cli/SKILL.md",
+      "source_commit": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "copy": "pinned upstream"
     },
     {
       "id": "android-cli-plugin",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official plugin reference only",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/build-with-google/"
     },
     {
       "id": "android-device-hub",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "device-hub"
-      ]
+      ],
+      "install_reference": "https://antigravity.google/docs/build-with-google/"
     },
     {
       "id": "antigravity-guide",
       "included": false,
-      "status": "pending provenance/license",
+      "status": "official plugin reference only",
       "aliases": [
         "antigravity_guide"
-      ]
+      ],
+      "install_reference": "https://antigravity.google/docs/build-with-google/"
     },
     {
       "id": "api-design-principles",
@@ -269,12 +275,14 @@
     },
     {
       "id": "clinical-trials-database",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "clinical_trials_database"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/clinical_trials_database/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "cloud-databases-onboarding",
@@ -294,8 +302,9 @@
     {
       "id": "compose-preview",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "official plugin reference only",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/build-with-google/"
     },
     {
       "id": "concise-planning",
@@ -1034,8 +1043,9 @@
     {
       "id": "generative_ui",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "built-in feature reference only",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/commands/generative-ui/"
     },
     {
       "id": "genie-4-live-world",
@@ -1087,11 +1097,14 @@
     },
     {
       "id": "google-maps-platform",
-      "included": false,
-      "status": "pending provenance/license",
+      "included": true,
+      "status": "Apache-2.0",
       "aliases": [
         "google_maps_platform"
-      ]
+      ],
+      "source": "https://github.com/googlemaps/agent-skills/blob/9cabc73ddf8408994659c901ad54eb8dfd4fbaa9/skills/google-maps-platform/SKILL.md",
+      "source_commit": "9cabc73ddf8408994659c901ad54eb8dfd4fbaa9",
+      "copy": "pinned upstream"
     },
     {
       "id": "grill-me",
@@ -1143,39 +1156,47 @@
     },
     {
       "id": "literature-search-arxiv",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "literature_search_arxiv"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_arxiv/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "literature-search-biorxiv",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "literature_search_biorxiv"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_biorxiv/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "literature-search-europepmc",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "literature_search_europepmc"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_europepmc/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "literature-search-openalex",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "literature_search_openalex"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_openalex/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "managing-python-dependencies",
@@ -1207,8 +1228,9 @@
     {
       "id": "mcp-app-development",
       "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "status": "built-in feature reference only",
+      "aliases": [],
+      "install_reference": "https://antigravity.google/docs/mcp-apps/"
     },
     {
       "id": "mcp-builder",
@@ -1278,12 +1300,14 @@
     },
     {
       "id": "openfda-database",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "openfda_database"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/openfda_database/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "paper-finder",
@@ -1317,9 +1341,12 @@
     },
     {
       "id": "planning-with-files",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/OthmanAdi/planning-with-files/blob/649f84280672737ae82a93fbf9228352f22524cf/skills/planning-with-files/SKILL.md",
+      "source_commit": "649f84280672737ae82a93fbf9228352f22524cf",
+      "copy": "pinned upstream"
     },
     {
       "id": "plugin",
@@ -1372,12 +1399,14 @@
     },
     {
       "id": "pubmed-database",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "pubmed_database"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/pubmed_database/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "python-patterns",
@@ -1587,15 +1616,21 @@
     },
     {
       "id": "telegram-bot-builder",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0 upstream / CC-BY-4.0 collection notices",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/telegram-bot-builder/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "telegram-mini-app",
-      "included": false,
-      "status": "pending provenance/license",
-      "aliases": []
+      "included": true,
+      "status": "Apache-2.0 upstream / CC-BY-4.0 collection notices",
+      "aliases": [],
+      "source": "https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/telegram-mini-app/SKILL.md",
+      "source_commit": "2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1",
+      "copy": "pinned upstream"
     },
     {
       "id": "test-driven-development",
@@ -1677,10 +1712,12 @@
     },
     {
       "id": "uv",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/uv/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "verification-before-completion",
@@ -1716,12 +1753,14 @@
     },
     {
       "id": "workflow-skill-creator",
-      "included": false,
-      "status": "official plugin reference only",
+      "included": true,
+      "status": "Apache-2.0 / CC-BY-4.0",
       "aliases": [
         "workflow_skill_creator"
       ],
-      "install_reference": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "source": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/workflow_skill_creator/SKILL.md",
+      "source_commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "copy": "pinned upstream"
     },
     {
       "id": "writing-plans",

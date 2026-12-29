@@ -34,3 +34,16 @@
 - [firebase/agent-skills](https://github.com/firebase/agent-skills/tree/0cda37b501bfe644b95e821bbf872de4f6efe820): [Apache-2.0](licenses/firebase--agent-skills.txt).
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2): [Apache-2.0](licenses/google-gemini--gemini-skills.txt).
 - [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195): [MIT](licenses/obra--superpowers.txt).
+
+## Закреплённые версии upstream для A-0.1.3
+
+Лицензии ниже относятся к компонентам из соответствующих источников, а не ко всему стеку. Для каждой добавленной позиции точный исходный файл указан в каталоге и манифесте.
+
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/649f84280672737ae82a93fbf9228352f22524cf): [MIT](licenses/OthmanAdi--planning-with-files.txt).
+- [android/skills](https://github.com/android/skills/tree/c3391a1fd07434c7d4e4b34838cbca26e5f569d0): [Apache-2.0](licenses/android--skills.txt).
+- [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills/tree/370f8f33e5bb27dffe8289ea9bdec436686613ce): [Apache-2.0 / CC-BY-4.0](licenses/google-deepmind--science-skills.txt).
+- [googlemaps/agent-skills](https://github.com/googlemaps/agent-skills/tree/9cabc73ddf8408994659c901ad54eb8dfd4fbaa9): [Apache-2.0](licenses/googlemaps--agent-skills.txt).
+- [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills/tree/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1): [Apache-2.0 upstream / CC-BY-4.0 collection notices](licenses/sickn33--antigravity-awesome-skills.txt).
+
+Google DeepMind Science Skills: copyright 2026 Google LLC; code Apache-2.0, other materials CC BY 4.0; see [CC BY 4.0 terms](https://creativecommons.org/licenses/by/4.0/legalcode) and the [upstream data-source terms](licenses/google-deepmind--science-skills-SKILL_LICENSES.md). No model weights or datasets included.
+The two Telegram skills credit Vibeship Spawner Skills (Apache 2.0) in their source headers. The attributed Markdown versions come from Agentic Awesome Skills; applicable collection terms are preserved in licenses/.
