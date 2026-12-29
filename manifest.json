@@ -1,6 +1,6 @@
 {
   "name": "Qeron Skills Stack",
-  "version": "A-0.1.8",
+  "version": "A-0.2.0",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
@@ -1890,5 +1890,9 @@
       "status": "Apache-2.0",
       "aliases": []
     }
-  ]
+  ],
+  "setup": {
+    "path": "setup/qeron-skills-setup/SKILL.md",
+    "version": "A-0.2.0"
+  }
 }
