@@ -72,3 +72,7 @@ General development skills from Agentic Awesome Skills retain each declared per-
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6): [MIT](../licenses/nextlevelbuilder--ui-ux-pro-max-skill-general.txt).
 
 Hyperresearch is listed under its catalog name; the upstream entry point declares native name deep-research and requires its CLI. UI/UX Pro Max and MCP Builder are pinned upstream editions; they are not claims of byte-for-byte identity with the older archive. Unlazy hooks are not registered or enabled by the stack.
+
+## A-0.2.1
+
+- [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui/blob/50a6a729f009597b3d1b992af475c455bec777ba/SKILL.md) 0.8.3 · [MIT](../skills/no-slop-ui/LICENSE) · Copyright (c) 2026 Leo Stehlik.

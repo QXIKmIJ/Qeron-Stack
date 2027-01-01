@@ -2,7 +2,7 @@
 
 [Русская документация](ru/README.md)
 
-A portable collection of skills and MCP integrations for AI agents. Current stack version: **A-0.2.0**.
+A portable collection of skills and MCP integrations for AI agents. Current stack version: **A-0.2.1**.
 
 ## Start with Qeron Stack Setup
 
@@ -16,7 +16,7 @@ Say “plan only” to preview without changes. On a full installation, QGENT be
 
 ## What's included
 
-- [Skills](docs/SKILLS.md): 163 bundled folders from 220 unique entries in the source inventory. The catalog also identifies official install references and deferred or excluded entries. Third-party originals and their licenses are preserved.
+- [Skills](docs/SKILLS.md): 164 bundled skills across 222 catalog entries. The catalog also identifies official install references and deferred or excluded entries. Third-party originals and their licenses are preserved.
 - [MCP](docs/MCP.md): 13 entries with sources, transports, and requirements. Enter tokens through the client's secure settings, never in chat or Git.
 - [Qeron agent profiles](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases): QGENT, Qchat, Qmed, and Qshort are versioned separately, not copied into Skills Stack.
 - [Changelog](CHANGELOG.md).

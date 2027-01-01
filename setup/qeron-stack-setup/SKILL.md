@@ -4,8 +4,8 @@ description: Set up Qeron Stack in the current agent. Use this skill to install 
 license: Proprietary
 metadata:
   author: QXIK_mIJ
-  version: "A-0.2.0"
-  stack_version: "A-0.2.0"
+  version: "A-0.2.1"
+  stack_version: "A-0.2.1"
 ---
 
 # Qeron Stack Setup

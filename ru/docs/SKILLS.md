@@ -2,6 +2,8 @@
 
 36 одинаковых папок исключены после сравнения всех путей и SHA-256 каждого файла. Для добавленных скиллов использованы файлы из проверенных публичных исходников на указанных коммитах, а не неизвестные локальные варианты.
 
+Для ревью интерфейсов используй [No Slop UI](../../skills/no-slop-ui/SKILL.md). [No Slop Design](https://github.com/agshinrajabov/no-slop-design) для крупных редизайнов устанавливается отдельно по запросу.
+
 | Скилл | Статус | Источник | Имена точных копий |
 | --- | --- | --- | --- |
 | [a11y-debugging](../../skills/a11y-debugging/SKILL.md) | BSD-3-Clause | [исходник](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/d736194c3b4bbff60b81f5017f4cc0788648628b/skills/a11y-debugging/SKILL.md) | — |
@@ -157,6 +159,7 @@
 | [ml-best-practices](../../skills/ml-best-practices/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/ml-best-practices/SKILL.md) | — |
 | [modern-web-guidance](../../skills/modern-web-guidance/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/skills/modern-web-guidance/SKILL.md) | — |
 | [nextjs-app-router-patterns](../../skills/nextjs-app-router-patterns/SKILL.md) | MIT | [исходник](https://github.com/sickn33/antigravity-awesome-skills/blob/2f22ed214e52241dd3a8acfec4ee59bbc3bbc9b1/skills/nextjs-app-router-patterns/SKILL.md) | — |
+| [no-slop-ui](../../skills/no-slop-ui/SKILL.md) | MIT | [исходник](https://github.com/LeoStehlik/no-slop-ui/blob/50a6a729f009597b3d1b992af475c455bec777ba/SKILL.md) | — |
 | [notebook-guidance](../../skills/notebook-guidance/SKILL.md) | Apache-2.0 | [исходник](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/notebook-guidance/SKILL.md) | — |
 | opencode | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://opencode.ai/docs/) | — |
 | [openfda-database](../../skills/openfda-database/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/openfda_database/SKILL.md) | openfda_database |
@@ -218,6 +221,7 @@
 | [verification-before-completion](../../skills/verification-before-completion/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) | superpowers-verification-before-completion |
 | visualize | отложен · файлы не включены | — | — |
 | [wayfinder](../../skills/wayfinder/SKILL.md) | MIT | [исходник](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md) | — |
+| no-slop-design | только ссылка, без автоустановки | [GitHub](https://github.com/agshinrajabov/no-slop-design) | — |
 | web-design-guidelines | ссылка на оригинал · файлы не включены | [официальная установка или документация](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | — |
 | [workflow-skill-creator](../../skills/workflow-skill-creator/SKILL.md) | Apache-2.0 / CC-BY-4.0 | [исходник](https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/workflow_skill_creator/SKILL.md) | workflow_skill_creator |
 | [writing-plans](../../skills/writing-plans/SKILL.md) | MIT | [исходник](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md) | — |

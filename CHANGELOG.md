@@ -1,6 +1,8 @@
 # Qeron Stack changelog
 
-## Unreleased
+## A-0.2.1
+
+- Bundled No Slop UI 0.8.3 for interface reviews. No Slop Design is an optional link only.
 
 - Renamed the installer to Qeron Stack Setup (`qeron-stack-setup`). All repository links now point to the canonical files.
 

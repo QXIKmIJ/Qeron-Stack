@@ -1,11 +1,11 @@
 {
   "name": "Qeron Stack",
-  "version": "A-0.2.0",
+  "version": "A-0.2.1",
   "source_skill_folders": 256,
   "exact_duplicate_folders_removed": 36,
   "unique_source_skill_folders": 220,
-  "bundled_skills": 163,
-  "unbundled_skill_candidates": 57,
+  "bundled_skills": 164,
+  "unbundled_skill_candidates": 58,
   "skills": [
     {
       "id": "a11y-debugging",
@@ -1348,6 +1348,15 @@
       "copy": "pinned upstream"
     },
     {
+      "id": "no-slop-ui",
+      "included": true,
+      "status": "MIT",
+      "aliases": [],
+      "source": "https://github.com/LeoStehlik/no-slop-ui/blob/50a6a729f009597b3d1b992af475c455bec777ba/SKILL.md",
+      "source_commit": "50a6a729f009597b3d1b992af475c455bec777ba",
+      "copy": "pinned upstream"
+    },
+    {
       "id": "notebook-guidance",
       "included": true,
       "status": "Apache-2.0",
@@ -1355,6 +1364,13 @@
       "source": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306/skills/notebook-guidance/SKILL.md",
       "source_commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
       "copy": "pinned upstream"
+    },
+    {
+      "id": "no-slop-design",
+      "included": false,
+      "status": "official upstream or installation reference only",
+      "aliases": [],
+      "install_reference": "https://github.com/agshinrajabov/no-slop-design"
     },
     {
       "id": "opencode",
@@ -1893,8 +1909,13 @@
   ],
   "setup": {
     "path": "setup/qeron-stack-setup/SKILL.md",
-    "localized_paths": { "ru": "ru/setup/qeron-stack-setup/SKILL.md" },
-    "legacy_names": ["qeron-skills-setup"],
-    "version": "A-0.2.0"
-  }
+    "localized_paths": {
+      "ru": "ru/setup/qeron-stack-setup/SKILL.md"
+    },
+    "legacy_names": [
+      "qeron-skills-setup"
+    ],
+    "version": "A-0.2.1"
+  },
+  "catalog_entries": 222
 }
